@@ -150,7 +150,7 @@ export const RESUME_DATA = {
       start: "Apr 2026",
       end: undefined,
       description:
-        "A reliability platform that turns scattered knowledge on why engineered parts fail into a living failure database, so engineers can learn from failures in other fields when doing FMEA, root-cause analysis and system-level risk assessment. As CTO I designed the app's architecture and built its LLM extraction pipeline: LangExtract with every source quote checked by code, plus an evaluation harness on a hand-checked 30-paper benchmark, where adding full texts doubled recall (28% → 57%) at 61% precision.",
+        "A reliability platform that turns scattered knowledge on why engineered parts fail into a living failure database, so engineers can learn from failures in other fields when doing FMEA, root-cause analysis and system-level risk assessment. As CTO I designed the app's architecture and built its LLM extraction pipeline: LangExtract with every source quote checked by code, plus an evaluation harness on a hand-checked 30-paper benchmark.",
     },
     {
       company: "Lattic3",
