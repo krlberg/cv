@@ -49,23 +49,16 @@ export const RESUME_DATA = {
       id: "embedded",
       title: "Electronics",
       skills: [
-        { label: "Arduino", url: "https://www.arduino.cc/" },
-        {
-          label: "ESP32",
-          url: "https://www.espressif.com/en/products/socs/esp32",
-        },
+        { label: "Arduino/ESP32", url: "https://www.arduino.cc/" },
         { label: "Raspberry Pi", url: "https://www.raspberrypi.com/" },
-        {
-          label: "I2C sensors",
-          url: "https://learn.sparkfun.com/tutorials/i2c/all",
-        },
-        {
-          label: "Signal conditioning",
-          url: "https://en.wikipedia.org/wiki/Signal_conditioning",
-        },
         {
           label: "RC electronics",
           url: "https://en.wikipedia.org/wiki/Electronic_speed_control",
+        },
+        { label: "KiCad", url: "https://www.kicad.org/" },
+        {
+          label: "Simulink",
+          url: "https://www.mathworks.com/products/simulink.html",
         },
       ],
     },
@@ -75,14 +68,9 @@ export const RESUME_DATA = {
       skills: [
         { label: "Onshape", url: "https://www.onshape.com/en/" },
         { label: "SolidWorks", url: "https://www.solidworks.com/" },
-        { label: "KiCad", url: "https://www.kicad.org/" },
         {
           label: "3D printing",
           url: "https://en.wikipedia.org/wiki/3D_printing",
-        },
-        {
-          label: "Simulink",
-          url: "https://www.mathworks.com/products/simulink.html",
         },
       ],
     },
@@ -93,7 +81,6 @@ export const RESUME_DATA = {
         { label: "Python", url: "https://www.python.org/" },
         { label: "C/C++", url: "https://isocpp.org/" },
         { label: "TypeScript", url: "https://www.typescriptlang.org/docs/" },
-        { label: "React", url: "https://react.dev/learn" },
         { label: "Next.js", url: "https://nextjs.org/docs" },
         {
           label: "MATLAB",
@@ -113,7 +100,6 @@ export const RESUME_DATA = {
         { label: "Solidity", url: "https://soliditylang.org/" },
         { label: "Foundry", url: "https://www.getfoundry.sh/" },
         { label: "Viem", url: "https://v1.viem.sh/docs/getting-started.html" },
-        { label: "Radix dApp Toolkit", url: "https://docs.radixdlt.com/" },
       ],
     },
   ],
@@ -130,7 +116,7 @@ export const RESUME_DATA = {
       // Facts from enos-fsw (FlightMain, FlightConfig). The sensors are still
       // simulated, so this describes the flight logic, not a flown rocket.
       description:
-        "I wrote the flight state machine for ENOS, RISE's rocket for the European Rocketry Challenge, in C++ on NASA's F Prime framework. It takes the rocket from safe and armed through launch, burnout and apogee to drogue and main parachute deployment and landing, with a backup trigger for every stage.",
+        "I wrote the flight state machine for ENOS, the RISE student team's rocket for the European Rocketry Challenge, in C++ on NASA's F Prime framework. It takes the rocket from safe and armed through launch, burnout and apogee to drogue and main parachute deployment and landing, with a backup trigger for every stage.",
     },
     {
       company: "Risk on Radar",
@@ -150,7 +136,7 @@ export const RESUME_DATA = {
       start: "Apr 2026",
       end: undefined,
       description:
-        "A reliability platform that turns scattered knowledge on why engineered parts fail into a living failure database, so engineers can learn from failures in other fields when doing FMEA, root-cause analysis and system-level risk assessment. As CTO I designed the app's architecture and built its LLM extraction pipeline: LangExtract with every source quote checked by code, plus an evaluation harness on a hand-checked 30-paper benchmark.",
+        "A reliability platform that turns scattered knowledge on why engineered parts fail into a living failure database, so engineers can learn from failures in other fields during FMEA and root-cause analysis. As CTO I designed the app's architecture and built its LLM extraction pipeline on LangExtract, with every source quote checked by code, plus an evaluation harness on a hand-checked 30-paper benchmark.",
     },
     {
       company: "Lattic3",
@@ -176,12 +162,11 @@ export const RESUME_DATA = {
       end: "",
       description: (
         <p>
-          Active suspension system for a 1/10 off-road RC car, built to stop it
-          rolling over or losing grip on uneven ground. An Arduino Nano reads
-          the tilt from an MPU6050 IMU, and a PID controller I wrote in C++
-          drives servos that shift the car&apos;s centre of mass and keep all
-          four wheels on the ground. I designed and 3D printed the linkages and
-          mounts, then tuned the controller on slopes and rough terrain.
+          Active suspension system for a 1/10 off-road RC car that keeps it
+          from rolling over or losing grip on uneven ground. An Arduino Nano
+          reads the tilt from an MPU6050 IMU, and a PID controller I wrote in
+          C++ drives servos that shift the car&apos;s centre of mass. I designed
+          and 3D printed the linkages and mounts, then tuned it on rough terrain.
         </p>
       ),
     },
@@ -560,7 +545,7 @@ export const RESUME_DATA = {
       role: "Full stack",
       description:
         "First-ever liquidation-free tokenized equity leverage platform on the Ink chain.",
-      techStack: ["TypeScript", "React", "Full stack"],
+      techStack: ["Solidity", "TypeScript", "Full stack"],
     },
     {
       hackathon: "ETHOxford 2025",
@@ -596,7 +581,7 @@ export const RESUME_DATA = {
       role: "Frontend",
       description:
         "Margin-trading app on Sui focused on simpler UX, using DeepBook and Pyth to make leveraged trading more accessible.",
-      techStack: ["Sui", "DeepBook", "Pyth", "Next.js"],
+      techStack: ["Sui", "Pyth", "Next.js"],
     },
     {
       hackathon: "Chainlink Convergence",
