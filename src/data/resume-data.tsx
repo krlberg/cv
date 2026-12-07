@@ -12,11 +12,11 @@ export const RESUME_DATA = {
   locations: [
     {
       label: "🇳🇱 Netherlands",
-      url: "https://www.google.com/maps/place/Enschede",
+      url: "https ://www.google.com/maps/place/Enschede",
     },
   ],
   about:
-    "Bachelor Advanced Technology student at the University of Twente. Wrote my first code on an Arduino at 10 and did my first crypto hackathon at 14. Now Chief of Software at RISE and co-founder of Risk on Radar.",
+    "Second-year Bachelor Advanced Technology student at the University of Twente. Wrote my first code on an Arduino at 10 and won my first crypto hackathon at 14. Now Chief of Software at RISE and co-founder of Risk on Radar.",
   avatarUrl: "./image.png",
   contact: {
     email: "",
@@ -127,27 +127,37 @@ export const RESUME_DATA = {
       title: "Chief of Software",
       start: "Sep 2026",
       end: undefined,
+      // Facts from enos-fsw (FlightMain, FlightConfig). The sensors are still
+      // simulated, so this describes the flight logic, not a flown rocket.
       description:
-        "Developing various systems required for the operations of a model rocket using the F Prime framework.",
+        "I wrote the flight state machine for ENOS, RISE's rocket for the European Rocketry Challenge, in C++ on NASA's F Prime framework. It takes the rocket from safe and armed through launch, burnout and apogee to drogue and main parachute deployment and landing, with a backup trigger for every stage.",
     },
     {
       company: "Risk on Radar",
       link: "https://riskonradar.com",
       articleLink: "https://www.linkedin.com/company/riskonradar/",
       articleLabel: "LinkedIn",
-      badges: ["FMEA", "Reliability", "Next.js", "TypeScript"],
+      badges: [
+        "Python",
+        "LLMs",
+        "NLP",
+        "Evaluation",
+        "Entrepreneurship",
+        "FMEA",
+        "Reliability",
+      ],
       title: "Co-founder & CTO",
       start: "Apr 2026",
       end: undefined,
       description:
-        "A platform that turns scattered knowledge on why engineered parts fail into one searchable database. As CTO I designed the architecture of the app and lead the technical side.",
+        "A reliability platform that turns scattered knowledge on why engineered parts fail into a living failure database, so engineers can learn from failures in other fields when doing FMEA, root-cause analysis and system-level risk assessment. As CTO I designed the app's architecture and built its LLM extraction pipeline: LangExtract with every source quote checked by code, plus an evaluation harness on a hand-checked 30-paper benchmark, where adding full texts doubled recall (28% → 57%) at 61% precision.",
     },
     {
       company: "Lattic3",
       link: "https://lattic3.xyz",
       articleLink: "https://www.radixdlt.com/blog/meet-the-project-lattic3",
       articleLabel: "Radix feature",
-      badges: ["DeFi", "Flash loans", "Next.js"],
+      badges: ["Crypto", "DeFi", "Flash loans", "UI/UX"],
       title: "Co-founder",
       start: "Oct 2024",
       end: "Aug 2025",
@@ -221,7 +231,7 @@ export const RESUME_DATA = {
         "https://www.utwente.nl/en/education/bachelor/programmes/advanced-technology/",
       start: "Sep 2025",
       end: "Sep 2028",
-      gpa: "7.2 / 10",
+      gpa: "7.5 / 10",
       courseGroups: [],
     },
     secondary: {

@@ -3,8 +3,30 @@ import { Button } from "@/components/ui/button";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { RESUME_DATA } from "@/data/resume-data";
 
+type Location = { readonly label: string; readonly url: string };
+type SocialLink = {
+  readonly name: string;
+  readonly url: string;
+  readonly icon: React.ElementType;
+  /** Printed as text in place of the icon, e.g. "github.com/Krlberg". */
+  readonly printLabel?: string;
+};
+type Contact = {
+  readonly email: string;
+  readonly social: readonly SocialLink[];
+};
+
+export type HeaderData = {
+  readonly name: string;
+  readonly initials: string;
+  readonly about: string;
+  readonly avatarUrl: string;
+  readonly locations: readonly Location[];
+  readonly contact: Contact;
+};
+
 interface LocationLinkProps {
-  locations: typeof RESUME_DATA.locations;
+  locations: readonly Location[];
 }
 
 function LocationLink({ locations }: LocationLinkProps) {
@@ -56,7 +78,7 @@ function SocialButton({ href, icon: Icon, label }: SocialButtonProps) {
 }
 
 interface ContactButtonsProps {
-  contact: typeof RESUME_DATA.contact;
+  contact: Contact;
   personalWebsiteUrl?: string;
 }
 
@@ -94,7 +116,7 @@ function ContactButtons({ contact, personalWebsiteUrl }: ContactButtonsProps) {
 }
 
 interface PrintContactProps {
-  contact: typeof RESUME_DATA.contact;
+  contact: Contact;
   personalWebsiteUrl?: string;
 }
 
@@ -121,7 +143,7 @@ function PrintContact({ contact, personalWebsiteUrl }: PrintContactProps) {
           rel="noopener noreferrer"
           aria-label={`Email: ${contact.email}`}
         >
-          <MailIcon className="size-4 text-foreground/70" />
+          {contact.email}
         </a>
       )}
       {contact.social.map((social) => (
@@ -132,7 +154,9 @@ function PrintContact({ contact, personalWebsiteUrl }: PrintContactProps) {
           rel="noopener noreferrer"
           aria-label={social.name}
         >
-          <social.icon className="size-4 text-foreground/70" />
+          {social.printLabel ?? (
+            <social.icon className="size-4 text-foreground/70" />
+          )}
         </a>
       ))}
     </div>
@@ -143,14 +167,19 @@ function PrintContact({ contact, personalWebsiteUrl }: PrintContactProps) {
  * Header component displaying personal information and contact details
  */
 export function Header({
+  data = RESUME_DATA,
   nameOverride,
   aboutOverride,
+  avatarClassName = "size-28 print:size-20",
 }: {
+  data?: HeaderData;
   nameOverride?: string;
   aboutOverride?: string;
+  /** Size classes for the photo, on screen and in print. */
+  avatarClassName?: string;
 } = {}) {
-  const displayName = nameOverride ?? RESUME_DATA.name;
-  const displayAbout = aboutOverride ?? RESUME_DATA.about;
+  const displayName = nameOverride ?? data.name;
+  const displayAbout = aboutOverride ?? data.about;
 
   return (
     <header className="flex items-start justify-between gap-4 print:gap-3">
@@ -167,26 +196,26 @@ export function Header({
           </p>
         ) : null}
 
-        <LocationLink locations={RESUME_DATA.locations} />
+        <LocationLink locations={data.locations} />
 
         <ContactButtons
-          contact={RESUME_DATA.contact}
+          contact={data.contact}
           // personalWebsiteUrl={RESUME_DATA.personalWebsiteUrl}
         />
 
         <PrintContact
-          contact={RESUME_DATA.contact}
+          contact={data.contact}
           // personalWebsiteUrl={RESUME_DATA.personalWebsiteUrl}
         />
       </div>
 
-      <Avatar className="size-28 print:size-20" aria-hidden="true">
+      <Avatar className={avatarClassName} aria-hidden="true">
         <AvatarImage
           alt={`${displayName}'s profile picture`}
-          src={RESUME_DATA.avatarUrl}
+          src={data.avatarUrl}
           className="scale-110 object-cover object-center"
         />
-        <AvatarFallback>{RESUME_DATA.initials}</AvatarFallback>
+        <AvatarFallback>{data.initials}</AvatarFallback>
       </Avatar>
     </header>
   );

@@ -149,6 +149,26 @@
     line-height: 1.28;
   }
 
+  /* The academic CV has room to spare, so it prints with looser leading. */
+  .resume-roomy .resume-body {
+    line-height: 1.45;
+  }
+
+  .resume-roomy .resume-details {
+    line-height: 1.45;
+  }
+
+  /* Light grey washes out on paper: darken it, keeping a little hierarchy. */
+  .resume-roomy .text-foreground\/70 {
+    color: hsl(var(--foreground) / 0.9);
+  }
+
+  .resume-roomy .text-foreground\/50,
+  .resume-roomy .text-foreground\/40,
+  .resume-roomy .text-muted-foreground {
+    color: hsl(var(--foreground) / 0.8);
+  }
+
   /*
    * Card padding is tuned per component via print:p-*; no blanket override
    * here. An earlier `.rounded-lg, .rounded-md { … !important }` rule beat

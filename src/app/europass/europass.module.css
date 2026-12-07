@@ -1,0 +1,250 @@
+/*
+ * The classic Europass CV: a narrow left column of right-aligned blue labels
+ * (section names, dates, skill names) and a wide right column of content,
+ * section rows closed by a thin blue rule, Arial throughout. Sized for A4; the
+ * PDF is printed with 12 mm side margins.
+ */
+
+.page {
+  --ep-blue: #0e4194;
+  --ep-ink: #3f3a38;
+  --ep-muted: #6e6e6e;
+  --ep-tint: #ecf0f9;
+  --ep-grid: #c5d0e6;
+  --ep-label: 52mm;
+  --ep-gap: 6mm;
+
+  background: #fff;
+  color: var(--ep-ink);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9pt;
+  line-height: 1.38;
+  max-width: 186mm;
+  margin: 0 auto;
+  padding: 14mm 0;
+}
+
+@media print {
+  .page {
+    padding: 0;
+    max-width: none;
+  }
+}
+
+.page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page a:hover {
+  text-decoration: underline;
+}
+
+/* The two-column row everything is built from. */
+
+.row {
+  display: grid;
+  grid-template-columns: var(--ep-label) 1fr;
+  column-gap: var(--ep-gap);
+  break-inside: avoid;
+}
+
+.label {
+  text-align: right;
+  color: var(--ep-blue);
+  font-size: 8pt;
+  padding-top: 1px;
+}
+
+.labelCaps {
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+/* Personal information */
+
+.name {
+  font-size: 18pt;
+  font-weight: 400;
+  color: var(--ep-ink);
+  margin: 0;
+  line-height: 1.1;
+}
+
+.photoCell {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.photo {
+  width: 30mm;
+  height: 37mm;
+  object-fit: cover;
+  object-position: 50% 28%;
+  display: block;
+}
+
+.contact {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+  font-size: 9pt;
+  align-content: start;
+}
+
+.contact li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.contactIcon {
+  color: var(--ep-blue);
+  flex: none;
+}
+
+.statement {
+  font-size: 9.5pt;
+}
+
+/* Section header: label on the left, rule across the right column. */
+
+.sectionHead {
+  margin: 14px 0 7px;
+  break-after: avoid;
+}
+
+.sectionHead .label {
+  font-size: 9pt;
+}
+
+.sectionRule {
+  align-self: center;
+  border-top: 1px solid var(--ep-blue);
+}
+
+/* Entries */
+
+.entry {
+  margin-bottom: 10px;
+}
+
+.entry:last-child {
+  margin-bottom: 0;
+}
+
+.position {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 10.5pt;
+  color: var(--ep-blue);
+  margin: 0;
+}
+
+.eqf {
+  flex: none;
+  font-size: 7.5pt;
+  color: var(--ep-blue);
+  border: 1px solid var(--ep-grid);
+  background: var(--ep-tint);
+  padding: 1px 6px;
+}
+
+.employer {
+  margin: 1px 0 2px;
+}
+
+.bullets {
+  margin: 2px 0 0;
+  padding-left: 13px;
+  list-style: square;
+}
+
+.bullets li {
+  margin: 1px 0;
+}
+
+.bullets li::marker {
+  color: var(--ep-blue);
+}
+
+.sector {
+  margin: 3px 0 0;
+}
+
+.sectorLabel {
+  color: var(--ep-blue);
+}
+
+.text {
+  margin: 0;
+}
+
+.skillRow {
+  margin-bottom: 8px;
+}
+
+/* Self-assessment grids (languages and digital) */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  text-align: center;
+  font-size: 8pt;
+  border-left: 1px solid var(--ep-grid);
+  border-top: 1px solid var(--ep-grid);
+}
+
+.grid > div {
+  border-right: 1px solid var(--ep-grid);
+  border-bottom: 1px solid var(--ep-grid);
+  padding: 3px 4px;
+}
+
+.gridHead {
+  background: var(--ep-tint);
+  color: var(--ep-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.gridSub {
+  color: var(--ep-blue);
+}
+
+.gridValue {
+  font-size: 9pt;
+  color: var(--ep-ink);
+}
+
+.span2 {
+  grid-column: span 2;
+}
+
+.legend {
+  font-size: 7.5pt;
+  color: var(--ep-muted);
+  margin: 3px 0 0;
+}
+
+.langName {
+  padding-top: 4px;
+}
+
+/* Additional information */
+
+.item {
+  margin: 0 0 4px;
+}
+
+.item:last-child {
+  margin-bottom: 0;
+}
+
+.itemTitle {
+  color: var(--ep-blue);
+}

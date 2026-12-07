@@ -24,14 +24,43 @@ interface SkillsListProps {
   title: string;
   skills: SkillCategory;
   className?: string;
+  printInline?: boolean;
 }
 
-function SkillsList({ title, skills, className }: SkillsListProps) {
+function SkillsList({
+  title,
+  skills,
+  className,
+  printInline,
+}: SkillsListProps) {
   return (
     <div className="mb-4 last:mb-0 print:mb-1">
-      <h3 className="resume-details font-mono text-foreground/50">{title}</h3>
+      {/* Print, when asked: one comma-separated line per category instead of chips. */}
+      {printInline && (
+        <p className="resume-details hidden font-mono text-foreground/70 print:block">
+          <span className="font-semibold text-foreground">{title}:</span>{" "}
+          {skills.map((skill, index) => (
+            <span key={skill.label}>
+              {index > 0 && ", "}
+              <a href={skill.url}>{skill.label}</a>
+            </span>
+          ))}
+        </p>
+      )}
+      <h3
+        className={cn(
+          "resume-details font-mono text-foreground/50",
+          printInline && "print:hidden",
+        )}
+      >
+        {title}
+      </h3>
       <ul
-        className={cn("flex list-none flex-wrap gap-1 p-0", className)}
+        className={cn(
+          "flex list-none flex-wrap gap-1 p-0",
+          printInline && "print:hidden",
+          className,
+        )}
         aria-label={`${title} skills`}
       >
         {skills.map((skill) => (
@@ -57,6 +86,8 @@ interface SkillsProps {
   categories?: readonly SkillGroup[];
   className?: string;
   sectionTitle?: string;
+  /** Print each category as a single line of text rather than chips. */
+  printInline?: boolean;
   categoryTitles?: {
     blockchain?: string;
     frontend?: string;
@@ -69,6 +100,7 @@ export function Skills({
   categories,
   className,
   sectionTitle = "Core stack",
+  printInline = false,
   categoryTitles,
 }: SkillsProps) {
   const resolvedCategories =
@@ -103,6 +135,7 @@ export function Skills({
           key={category.id}
           title={category.title}
           skills={category.skills}
+          printInline={printInline}
         />
       ))}
     </Section>

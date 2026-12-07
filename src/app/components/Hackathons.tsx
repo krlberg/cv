@@ -3,18 +3,26 @@
 import { Badge } from "@/components/ui/badge";
 import { Section } from "@/components/ui/section";
 import { RESUME_DATA } from "@/data/resume-data";
+import { cn } from "@/lib/utils";
 
-type HackathonProject = (typeof RESUME_DATA)["hackathons"][number];
+export type HackathonProject = {
+  readonly hackathon: string;
+  readonly hackathonUrl: string;
+  readonly projectName: string;
+  readonly projectUrl: string;
+  readonly achievement: string;
+  readonly teamSize: number;
+  readonly role: string;
+  readonly description: string;
+  readonly techStack: readonly string[];
+};
 
 function StackTags({ tags }: { tags: readonly string[] }) {
   return (
     <ul className="mt-2 flex list-none flex-wrap gap-1 p-0 print:mt-1 print:gap-0.5">
       {tags.map((tag) => (
         <li key={tag}>
-          <Badge
-            variant="secondary"
-            className="align-middle"
-          >
+          <Badge variant="secondary" className="align-middle">
             {tag}
           </Badge>
         </li>
@@ -50,10 +58,7 @@ function HackathonItem({ project }: { project: HackathonProject }) {
             · {project.role}
           </p>
         </div>
-        <Badge
-          className="align-middle"
-          variant="outline"
-        >
+        <Badge className="align-middle" variant="outline">
           {project.achievement}
         </Badge>
       </div>
@@ -65,24 +70,44 @@ function HackathonItem({ project }: { project: HackathonProject }) {
   );
 }
 
-export function Hackathons() {
+export function Hackathons({
+  projects = RESUME_DATA.hackathons,
+  countLabel = "15+ hackathons",
+  printCount = false,
+  printCards = false,
+}: {
+  projects?: readonly HackathonProject[];
+  countLabel?: string;
+  /** Keep the count next to the title on paper too. */
+  printCount?: boolean;
+  /** Print the cards (two columns) instead of the one-line bullets. */
+  printCards?: boolean;
+} = {}) {
   return (
     <Section className="print:space-y-2">
-      <div className="flex items-baseline justify-between gap-3">
+      <div className="flex items-baseline justify-between gap-3 print:break-after-avoid">
         <h2 className="resume-section-title font-bold" id="hackathon-projects">
           Hackathon projects
         </h2>
-        <p className="resume-details font-mono text-foreground/50 print:hidden">
-          15+ hackathons
+        <p
+          className={cn(
+            "resume-details font-mono text-foreground/50",
+            !printCount && "print:hidden",
+          )}
+        >
+          {countLabel}
         </p>
       </div>
 
       <div
-        className="grid grid-cols-1 gap-3 print:hidden md:grid-cols-2"
+        className={cn(
+          "grid grid-cols-1 gap-3 md:grid-cols-2",
+          printCards ? "print:grid-cols-2 print:gap-2" : "print:hidden",
+        )}
         role="feed"
         aria-labelledby="hackathon-projects"
       >
-        {RESUME_DATA.hackathons.map((project) => (
+        {projects.map((project) => (
           <HackathonItem
             key={`${project.hackathon}-${project.projectName}`}
             project={project}
@@ -90,18 +115,35 @@ export function Hackathons() {
         ))}
       </div>
 
-      {/* Print: one line each. The cards are for reading, this is for the resume. */}
-      <ul className="hidden list-none p-0 print:block">
-        {RESUME_DATA.hackathons.map((project) => (
+      {/* Print: one bullet each. The cards are for reading, this is for the resume. */}
+      <ul
+        className={cn(
+          "hidden list-disc space-y-0.5 pl-4 marker:text-foreground/40",
+          !printCards && "print:block",
+        )}
+      >
+        {projects.map((project) => (
           <li
             key={`print-${project.hackathon}-${project.projectName}`}
-            className="resume-details font-mono text-foreground/70"
+            className="resume-details pl-0.5 font-mono text-foreground/70 print:break-inside-avoid"
           >
-            <span className="font-semibold text-foreground">
+            <a
+              href={project.projectUrl}
+              className="font-semibold text-foreground underline decoration-foreground/30 underline-offset-2"
+            >
               {project.projectName}
-            </span>{" "}
-            · {project.description} ({project.hackathon},{" "}
-            {project.achievement})
+            </a>{" "}
+            — {project.description}{" "}
+            <span className="whitespace-nowrap">
+              (
+              <a
+                href={project.hackathonUrl}
+                className="underline decoration-foreground/30 underline-offset-2"
+              >
+                {project.hackathon}
+              </a>{" "}
+              · {project.achievement})
+            </span>
           </li>
         ))}
       </ul>
