@@ -5,7 +5,7 @@
 <title>Kirill Rybkov CV</title>
 <link rel="stylesheet" href="cv.css">
 </head>
-<body class="tight">
+<body class="large">
 <header>
   <h1>Kirill Rybkov</h1>
   <p class="contact">Enschede, Netherlands <i>|</i> <a href="https://krlberg.dev">krlberg.dev</a> <i>|</i> <a href="https://github.com/Krlberg">github.com/Krlberg</a> <i>|</i> <a href="https://www.linkedin.com/in/kirillrybkov/">linkedin.com/in/kirillrybkov</a></p>
@@ -26,46 +26,44 @@
 <section>
   <div class="row"><h3><a href="https://www.radixdlt.com/blog/meet-the-project-lattic3">Lattic3</a> <span>Co-founder, strategy design. Leveraged lending startup on a blockchain</span></h3><time>Oct 2024 – Aug 2025</time></div>
   <ul>
-    <li>Designed the looping strategy that multiplies lending yield. Instead of depositing and borrowing over and over, a flash loan (borrowed and repaid within one transaction) opens the whole position at once.</li>
-    <li>Modelled the net yield before fees, <span class="nowrap">leverage × supply rate − (leverage − 1) × borrow rate</span>, plus the leverage cap, the rebalancing and the alerts ahead of liquidation.</li>
-    <li>Simulated a delta-neutral carry trade in Python: lend an asset, hedge it with 3x perpetual futures, earn yield plus funding.</li>
-    <li>Grew out of <a href="https://github.com/Lattic3-RDX/lending-dapp">Radish</a>, <b>2nd place ($5k)</b> at the <a href="https://eblockchainconvention.com/hackathon/">EBC10</a> blockchain hackathon. Launched on the live Radix network (mainnet) across 18 asset pairs, with $20k in grants. I also built the front end; my co-founder wrote the on-chain code.</li>
+    <li>Designed the strategy behind our main product, which multiplies the yield people earn from lending. A flash loan, borrowed and repaid in the same transaction, opens the whole position at once.</li>
+    <li>Worked out what a position really earns after borrowing costs, how much leverage is safe, and when to rebalance or warn the user before a liquidation.</li>
+    <li>Simulated a delta-neutral carry trade in Python: lend an asset, short it with perpetual futures, and earn the lending yield plus the funding payments.</li>
+    <li>Began as <a href="https://github.com/Lattic3-RDX/lending-dapp">Radish</a>, <b>2nd place ($5k)</b> at the <a href="https://eblockchainconvention.com/hackathon/">EBC10</a> blockchain hackathon in Barcelona. Launched on the Radix mainnet with 18 asset pairs and $20k in grants. I also built the front end; my co-founder wrote the smart contracts.</li>
   </ul>
 </section>
 
 <h2>Blockchain hackathons <span>15+ entered, mostly building finance apps that run on a blockchain</span></h2>
 <section>
-  <div class="row"><h3><a href="https://devpost.com/software/paragon-h8isc4">Paragon</a> <span>Leveraged stock trading with no liquidations. Team of 3, Solidity</span></h3><time><a href="https://xstocks-market-open.devpost.com/">xStocks EthCC 2026</a>, <b>$3.3k prize</b></time></div>
+  <div class="row"><h3><a href="https://devpost.com/software/paragon-h8isc4">Paragon</a> <span>Leveraged stock trading without liquidations (Team size: 3)</span></h3><time><a href="https://xstocks-market-open.devpost.com/">xStocks EthCC 2026</a>, Cannes, <b>$3.3k prize</b></time></div>
   <ul>
-    <li>Splits blockchain versions of the SPY and QQQ funds into a token held at $1 and a leveraged token that takes all the gains and losses. Traders get 2x to 5x leverage with no margin calls, funding or borrowing costs.</li>
-    <li>Three defences step in as collateral falls: fees that steer leverage back towards 3x, a reserve pool that absorbs losses, and a treasury backstop.</li>
-    <li>We set the limits from historical SPY and QQQ prices: 99.9% one-day value at risk is 8.6%, which needs at least 109.4% collateral, so the first defence starts at 125%.</li>
-    <li>Stress tests: a 9% one-day drop triggers nothing, while a 2008-style 35% fall wipes out the leveraged token. I wrote the core accounting for issuing and redeeming both tokens, and the portfolio risk and profit tracking.</li>
+    <li>Gives traders 2x to 5x leverage on SPY and QQQ without the risk of being liquidated. Each deposit is split into a stable $1 token and a leveraged token that takes all the gains and losses.</li>
+    <li>I wrote the Solidity code that issues and redeems both tokens. As a team, we set the collateral limits using value at risk on past SPY and QQQ prices and tested them against a 2008-style crash.</li>
   </ul>
 </section>
 <section>
-  <div class="row"><h3><a href="https://github.com/Krlberg/strikeline">Strikeline</a> <span>Options trading app. Solo, Solidity and TypeScript, 147 tests</span></h3><time><a href="https://ethglobal.com/events/ethonline2026">ETHGlobal ETHOnline 2026</a></time></div>
+  <div class="row"><h3><a href="https://github.com/Krlberg/strikeline">Strikeline</a> <span>Options trading app (Team size: 1)</span></h3><time><a href="https://ethglobal.com/events/ethonline2026">ETHOnline 2026</a>, online</time></div>
   <ul>
-    <li>Lets people sell covered calls on the cryptocurrency ether (ETH). A formula moves the quotes by itself as expiry nears, and the seller earns only when someone trades.</li>
-    <li>Replayed 7 days of real ETH prices against a simulated arbitrageur. Priced at 60% volatility (46.6% realised), it finished $201 ahead of just holding, on about $50k. Priced at 15%, it did worse than a standard automated market maker.</li>
+    <li>Lets people earn income on the cryptocurrency ether (ETH) by selling covered calls.</li>
+    <li>I built it in Solidity and TypeScript and tested it on a week of real prices. It beat simply holding ETH when I priced volatility high enough, but lost to a standard automated market maker when I priced it too low.</li>
   </ul>
 </section>
 <section>
-  <div class="row"><h3><a href="https://taikai.network/ethlisbon/hackathons/ethlisbon-2022/projects/cl9tpj350446301zcoiepyje5/idea">Lekker Finance</a> <span>Leveraged trading in one click. Team of 4</span></h3><time><a href="https://taikai.network/ethlisbon/hackathons/ethlisbon-2022">ETHLisbon 2022</a>, <b>finalist, $10k</b></time></div>
+  <div class="row"><h3><a href="https://taikai.network/ethlisbon/hackathons/ethlisbon-2022/projects/cl9tpj350446301zcoiepyje5/idea">Lekker Finance</a> <span>Leveraged trading in one click (Team size: 4)</span></h3><time><a href="https://taikai.network/ethlisbon/hackathons/ethlisbon-2022">ETHLisbon 2022</a>, Lisbon, <b>finalist, $10k</b></time></div>
   <ul>
-    <li>Opens a leveraged position in one step instead of many rounds of borrowing and buying. Positions can be traded.</li>
+    <li>Opens a leveraged position in one step instead of many rounds of borrowing. I was responsible for the design.</li>
   </ul>
 </section>
 <section>
-  <div class="row"><h3><a href="https://dorahacks.io/buidl/22626">Protein Mango</a> <span>Earthquake insurance that pays out automatically. Team of 3</span></h3><time><a href="https://dorahacks.io/hackathon/eth-oxford-2025">ETHOxford 2025</a>, <b>$3k prize</b></time></div>
+  <div class="row"><h3><a href="https://dorahacks.io/buidl/22626">Protein Mango</a> <span>Earthquake insurance that pays out automatically (Team size: 3)</span></h3><time><a href="https://dorahacks.io/hackathon/eth-oxford-2025">ETHOxford 2025</a>, Oxford, <b>$3k prize</b></time></div>
   <ul>
-    <li>Investors set a premium and payout for an area. If outside data confirms a quake there, the claim is paid at once. I built the front end.</li>
+    <li>Claims are paid as soon as outside data confirms an earthquake in the area. I was responsible for the front end.</li>
   </ul>
 </section>
 <section>
-  <div class="row"><h3><a href="https://ethglobal.com/showcase/oshio-99nv7">Oshio</a> <span>Margin trading app. Solo, TypeScript</span></h3><time><a href="https://ethglobal.com/events/hackmoney2026">ETHGlobal HackMoney 2026</a>, <b>$1k prize</b></time></div>
+  <div class="row"><h3><a href="https://ethglobal.com/showcase/oshio-99nv7">Oshio</a> <span>Simpler margin trading app (Team size: 1)</span></h3><time><a href="https://ethglobal.com/events/hackmoney2026">HackMoney 2026</a>, online, <b>$1k prize</b></time></div>
   <ul>
-    <li>Front end for going long or short with borrowed money, showing live risk, liquidation price and borrowing cost.</li>
+    <li>Lets people go long or short with borrowed money from a single screen. I built all of it in TypeScript.</li>
   </ul>
 </section>
 <section>
@@ -74,23 +72,23 @@
 
 <h2>Software and engineering</h2>
 <section>
-  <div class="row"><h3><a href="https://www.riseteam.nl/">RISE</a> <span>Chief of Software, student rocketry team. C++</span></h3><time>Sep 2026 – Present</time></div>
+  <div class="row"><h3><a href="https://riskonradar.com/">Risk on Radar</a> <span>Co-founder &amp; CTO. Engineering reliability platform</span></h3><time>Apr 2026 – Present</time></div>
   <ul>
-    <li>Wrote our competition rocket's flight state machine in C++ on NASA's F&nbsp;Prime, with a backup trigger for every stage.</li>
+    <li>Co-founded a platform that turns published research into a searchable database of why engineered parts fail.</li>
+    <li>Built the LLM pipeline that extracts failure modes, causes and effects from papers using Google's LangExtract library, and verifies every quote against the source text.</li>
+    <li>Built the evaluation framework that benchmarks models and prompts against a verified reference set, measuring extraction accuracy and cost per paper.</li>
   </ul>
 </section>
 <section>
-  <div class="row"><h3><a href="https://riskonradar.com/">Risk on Radar</a> <span>Co-founder &amp; CTO, engineering reliability data. Python, LLMs</span></h3><time>Apr 2026 – Present</time></div>
+  <div class="row"><h3><a href="https://www.riseteam.nl/">RISE</a> <span>Chief of Software. Student rocketry team</span></h3><time>Sep 2026 – Present</time></div>
   <ul>
-    <li>Co-founded a platform that turns scattered research on why engineered parts fail into one searchable failure database.</li>
-    <li>Built the LLM pipeline that pulls failures, causes and effects out of papers and drops any claim not quoted word for word.</li>
-    <li>Built the harness that scores it on 30 papers against a checked reference, and compares models on accuracy and cost.</li>
+    <li>Wrote the C++ flight logic for our competition rocket, from launch to landing, using NASA's F&nbsp;Prime framework.</li>
   </ul>
 </section>
 <section>
-  <div class="row"><h3>Ball-on-seesaw controller <span>University team. ESP32, PID control</span></h3></div>
+  <div class="row"><h3>Ball-on-seesaw controller <span>University team project</span></h3></div>
   <ul>
-    <li>The paper design met the spec in 3 of 10 runs, so we built a test harness where an LLM agent tuned it from each result. After about 650 runs it met the spec in all 10, about 50% faster and with about 40% less overshoot.</li>
+    <li>A seesaw that tilts itself to roll a ping-pong ball to a chosen spot and keep it there. We designed the controller, then built a test rig where an AI agent ran it hundreds of times and tuned it until it passed every run.</li>
   </ul>
 </section>
 

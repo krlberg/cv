@@ -5,7 +5,7 @@
 <title>Kirill Rybkov CV</title>
 <link rel="stylesheet" href="cv.css">
 </head>
-<body>
+<body class="large">
 <header>
   <h1>Kirill Rybkov</h1>
   <p class="contact">Enschede, Netherlands <i>|</i> <a href="https://krlberg.dev">krlberg.dev</a> <i>|</i> <a href="https://github.com/Krlberg">github.com/Krlberg</a> <i>|</i> <a href="https://www.linkedin.com/in/kirillrybkov/">linkedin.com/in/kirillrybkov</a></p>
@@ -33,9 +33,9 @@
 <section>
   <div class="row"><h3><a href="https://riskonradar.com/">Risk on Radar</a> <span>Co-founder &amp; CTO. Python, LLMs</span></h3><time>Apr 2026 – Present</time></div>
   <ul>
-    <li>Co-founded a platform that turns scattered research on why engineered parts fail into one searchable failure database, for FMEA and root-cause analysis. Designed the architecture.</li>
-    <li>Built the LLM pipeline that pulls failures, causes and effects out of papers and drops any claim whose quote isn't word for word in the source.</li>
-    <li>Built the test harness that scores it on 30 papers against a checked reference table, and compares models on accuracy and cost per paper.</li>
+    <li>Co-founded a platform that turns published research into a searchable database of why engineered parts fail.</li>
+    <li>Built the LLM pipeline that extracts failure modes, causes and effects from papers using Google's LangExtract library, and verifies every quote against the source text.</li>
+    <li>Built the evaluation framework that benchmarks models and prompts against a verified reference set, measuring extraction accuracy and cost per paper.</li>
   </ul>
 </section>
 
@@ -44,7 +44,7 @@
   <div class="row"><h3>Ball-on-seesaw controller <span>University team. ESP32, PID control</span></h3></div>
   <ul>
     <li>Cascade PID control on an ESP32-S3 moves a ping-pong ball 20 cm along a seesaw and settles it within 5 s.</li>
-    <li>The paper design met the spec in 3 of 10 runs, so we built a test harness where an LLM agent tuned it from each result. After about 650 runs it met the spec in all 10, about 50% faster and with about 40% less overshoot.</li>
+    <li>Our first design passed only 3 of 10 test runs. We built a rig where an LLM agent could run the controller, measure the result and adjust its parameters. After about 650 runs it passed all 10 and settled the ball twice as fast.</li>
   </ul>
 </section>
 <section>
@@ -91,7 +91,7 @@
   <dt>Programming</dt><dd>C++, Python (NumPy, SciPy, SymPy), MATLAB, Simulink, TypeScript, Git</dd>
   <dt>Hardware</dt><dd>Arduino, ESP32, Raspberry Pi, IMU sensing, PID control, KiCad</dd>
   <dt>CAD</dt><dd>Onshape, SolidWorks, 3D printing</dd>
-  <dt>Hackathons</dt><dd>15+, on blockchain. Finalist at ETHLisbon 2022 ($10k), 2nd at EBC10 ($5k), 3rd at LUKSO BuildUP (€5k)</dd>
+  <dt>Hackathons</dt><dd>15+ on blockchain. Finalist at ETHLisbon ($10k), 2nd at EBC10 ($5k), 3rd at LUKSO BuildUP (€5k)</dd>
   <dt>Conference</dt><dd><a href="https://events.ycombinator.com/startup-school-2026">Y Combinator Startup School 2026</a>, San Francisco (attended)</dd>
   <dt>Languages</dt><dd>Russian (native), English (C2), Spanish (A2–B1)</dd>
 </dl>
