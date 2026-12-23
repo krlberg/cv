@@ -20,7 +20,7 @@ ul{list-style:none}
 li{position:relative;padding-left:4mm}
 li::before{content:"";position:absolute;left:.6mm;top:1.6mm;width:1.1mm;height:1.1mm;border-radius:50%;background:#7b828e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 p b{font-weight:650;color:#000}
-p b~a,li a{text-decoration:underline;text-decoration-color:#a5abb5;text-underline-offset:.6mm}
+p b~a,li a,time a,dd a{text-decoration:underline;text-decoration-color:#a5abb5;text-underline-offset:.6mm}
 .nowrap{white-space:nowrap}
 dl{display:grid;grid-template-columns:23mm 1fr;row-gap:.5mm}
 dt{font-weight:650;color:#000}
