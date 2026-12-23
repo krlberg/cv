@@ -24,12 +24,12 @@
 
 <h2>Finance projects</h2>
 <section>
-  <div class="row"><h3><a href="https://www.radixdlt.com/blog/meet-the-project-lattic3">Lattic3</a> <span>Co-founder, strategy design. Leveraged lending startup</span></h3><time>Oct 2024 – Aug 2025</time></div>
+  <div class="row"><h3><a href="https://www.radixdlt.com/blog/meet-the-project-lattic3">Lattic3</a> <span>Co-founder, strategy design. Leveraged lending startup on a blockchain</span></h3><time>Oct 2024 – Aug 2025</time></div>
   <ul>
-    <li>Designed the looping strategy that multiplies lending yield. A flash loan replaces the repeated deposit-and-borrow loop, so a leveraged position opens in one transaction.</li>
+    <li>Designed the looping strategy that multiplies lending yield. Instead of depositing and borrowing over and over, a flash loan (borrowed and repaid within one transaction) opens the whole position at once.</li>
     <li>Modelled the net yield before fees, <span class="nowrap">leverage × supply rate − (leverage − 1) × borrow rate</span>, plus the leverage cap, the rebalancing and the alerts ahead of liquidation.</li>
     <li>Simulated a delta-neutral carry trade in Python: lend an asset, hedge it with 3x perpetual futures, earn yield plus funding.</li>
-    <li>Grew out of <a href="https://github.com/Lattic3-RDX/lending-dapp">Radish</a>, <b>2nd place ($5k)</b> at the EBC10 hackathon, and launched across 18 asset pairs with $20k in grants. I also built the front end; my co-founder wrote the smart contracts.</li>
+    <li>Grew out of <a href="https://github.com/Lattic3-RDX/lending-dapp">Radish</a>, <b>2nd place ($5k)</b> at the EBC10 blockchain hackathon, and launched across 18 asset pairs with $20k in grants. I also built the front end; my co-founder wrote the on-chain code.</li>
   </ul>
 </section>
 <section>
@@ -39,40 +39,40 @@
   </ul>
 </section>
 
-<h2>Finance hackathons <span>15+ hackathons entered</span></h2>
+<h2>Blockchain hackathons <span>15+ entered, mostly building finance apps that run on a blockchain</span></h2>
 <section>
-  <div class="row"><h3><a href="https://github.com/Krlberg/strikeline">Strikeline</a> <span>Options on ETH. Solo, Solidity and TypeScript, 147 tests</span></h3><time>ETHGlobal ETHOnline 2026</time></div>
+  <div class="row"><h3><a href="https://github.com/Krlberg/strikeline">Strikeline</a> <span>Options trading app. Solo, Solidity and TypeScript, 147 tests</span></h3><time>ETHGlobal ETHOnline 2026</time></div>
   <ul>
-    <li>Covered calls written as a pricing curve (RMM-01): the quotes move by themselves as expiry nears, and the seller earns only when someone trades.</li>
-    <li>Replayed 7 days of real ETH/USD prices against a simulated arbitrageur. Priced at 60% volatility (46.6% realised), it finished $201 ahead of holding on about $50k. Priced at 15%, an ordinary liquidity pool beat it.</li>
+    <li>Lets people sell covered calls on the cryptocurrency ether (ETH). A formula moves the quotes by itself as expiry nears, and the seller earns only when someone trades.</li>
+    <li>Replayed 7 days of real ETH prices against a simulated arbitrageur. Priced at 60% volatility (46.6% realised), it finished $201 ahead of just holding, on about $50k. Priced at 15%, it did worse than a standard automated market maker.</li>
   </ul>
 </section>
 <section>
-  <div class="row"><h3><a href="https://devpost.com/software/paragon-h8isc4">Paragon</a> <span>Leveraged stock trading without liquidations. Team of 3, Solidity</span></h3><time>xStocks EthCC 2026, <b>$3.3k prize</b></time></div>
+  <div class="row"><h3><a href="https://devpost.com/software/paragon-h8isc4">Paragon</a> <span>Leveraged stock trading with no forced sell-offs. Team of 3, Solidity</span></h3><time>xStocks EthCC 2026, <b>$3.3k prize</b></time></div>
   <ul>
-    <li>Splits tokenised SPY and QQQ into a stablecoin and a leveraged token, with fees that keep leverage between 2x and 5x. We set the collateral threshold from 99.9% one-day value at risk. I wrote the mint and redeem accounting.</li>
+    <li>Splits blockchain versions of the SPY and QQQ funds into a stable dollar token and a leveraged one, and fees that keep leverage between 2x and 5x. We set the safety buffer from 99.9% one-day value at risk. I wrote the issue and redeem accounting.</li>
   </ul>
 </section>
 <section>
-  <div class="row"><h3><a href="https://taikai.network/ethlisbon/hackathons/ethlisbon-2022/projects/cl9tpj350446301zcoiepyje5/idea">Lekker Finance</a> <span>One-click leveraged trading. Team of 4</span></h3><time>ETHLisbon 2022, <b>finalist, $10k</b></time></div>
+  <div class="row"><h3><a href="https://taikai.network/ethlisbon/hackathons/ethlisbon-2022/projects/cl9tpj350446301zcoiepyje5/idea">Lekker Finance</a> <span>Leveraged trading in one click. Team of 4</span></h3><time>ETHLisbon 2022, <b>finalist, $10k</b></time></div>
   <ul>
-    <li>Flash swaps open a leveraged position in one transaction. Each position is a token, so other strategies can hold it.</li>
+    <li>Opens a leveraged position in one step instead of many rounds of borrowing and buying. Positions can be traded.</li>
   </ul>
 </section>
 <section>
-  <div class="row"><h3><a href="https://ethglobal.com/showcase/scrbl-6d9uh">Scrbl</a> <span>Loans priced by credit score. Team of 3, Solidity</span></h3><time>ETHGlobal Brussels, <b>Worldcoin pool prize</b></time></div>
+  <div class="row"><h3><a href="https://ethglobal.com/showcase/scrbl-6d9uh">Scrbl</a> <span>Loans priced by credit score. Team of 3, Solidity</span></h3><time>ETHGlobal Brussels, <b>sponsor prize (Worldcoin)</b></time></div>
   <ul>
-    <li>I built the pricing, health and scoring logic. Four credit tiers set the collateral (10–80%) and the interest (10–50%).</li>
+    <li>I built the scoring and pricing. Credit tier sets a borrower's collateral (10–80% of the loan) and interest (10–50%).</li>
   </ul>
 </section>
 <section>
-  <div class="row"><h3><a href="https://ethglobal.com/showcase/oshio-99nv7">Oshio</a> <span>Margin trading on Sui. Solo, TypeScript</span></h3><time>ETHGlobal HackMoney 2026, <b>$1k prize</b></time></div>
+  <div class="row"><h3><a href="https://ethglobal.com/showcase/oshio-99nv7">Oshio</a> <span>Margin trading app. Solo, TypeScript</span></h3><time>ETHGlobal HackMoney 2026, <b>$1k prize</b></time></div>
   <ul>
-    <li>Front end for long and short positions on DeepBook, with live risk ratio, liquidation price and borrowing cost.</li>
+    <li>Front end for going long or short with borrowed money, showing live risk, liquidation price and borrowing cost.</li>
   </ul>
 </section>
 <section>
-  <p><b>Also won prizes with</b> <a href="https://llp-woad.vercel.app/">LUKSO Lending Protocol</a> (3rd place, €5k), <a href="https://ethglobal.com/showcase/the-loan-stream-vp2cc">The Loan Stream</a> (4 prizes, $2.8k) and <a href="https://aletheia-gilt.vercel.app">Aletheia</a>, a prediction market ($500).</p>
+  <p><b>Also won prizes with</b> <a href="https://llp-woad.vercel.app/">LUKSO Lending Protocol</a>, a lending app (3rd place, €5k), <a href="https://ethglobal.com/showcase/the-loan-stream-vp2cc">The Loan Stream</a>, loans paid out by the second (4 prizes, $2.8k), and <a href="https://aletheia-gilt.vercel.app">Aletheia</a>, a prediction market ($500).</p>
 </section>
 
 <h2>Software and engineering</h2>
@@ -99,7 +99,7 @@
 
 <h2>Skills and other</h2>
 <dl>
-  <dt>Programming</dt><dd>Python (NumPy, SciPy, SymPy), C++, TypeScript, Solidity, MATLAB, Git</dd>
+  <dt>Programming</dt><dd>Python (NumPy, SciPy, SymPy), C++, TypeScript, Solidity (blockchain), MATLAB, Git</dd>
   <dt>Conference</dt><dd>Y Combinator Startup School 2026, San Francisco (attended)</dd>
   <dt>Languages</dt><dd>Russian (native), English (C2), Spanish (A2–B1)</dd>
 </dl>
