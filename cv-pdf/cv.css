@@ -1,0 +1,31 @@
+/* Shared style for the one-page CVs. Print with build.sh. */
+@font-face{font-family:Inter;font-weight:100 900;src:url(inter.woff2) format("woff2")}
+@page{size:A4;margin:11mm 14mm 10mm}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font:400 9pt/1.36 Inter,Arial,sans-serif;color:#1c1f24;max-width:182mm;margin:0 auto}
+a{color:inherit;text-decoration:none}
+h1{font-size:19pt;font-weight:700;letter-spacing:-.01em;line-height:1.15;color:#000}
+.contact{margin:1.5mm 0 1mm;color:#3a3f47}
+.contact i{font-style:normal;color:#a5abb5;padding:0 1mm}
+h2{font-size:10.4pt;font-weight:700;color:#000;border-bottom:.35mm solid #1c1f24;padding-bottom:.5mm;margin:3mm 0 1.3mm}
+h2 span{font-weight:400;font-size:8.6pt;color:#4a505a;margin-left:1.2mm}
+section{margin-bottom:1.5mm;break-inside:avoid}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
+h3{font-size:9.2pt;font-weight:650;color:#000}
+h3 span{font-weight:400;color:#4a505a;margin-left:1.2mm}
+h3 a{text-decoration:underline;text-decoration-color:#a5abb5;text-underline-offset:.6mm}
+time{white-space:nowrap;color:#4a505a;font-size:8.5pt}
+time b{font-weight:650;color:#000}
+ul{list-style:none}
+li{position:relative;padding-left:4mm}
+li::before{content:"";position:absolute;left:.6mm;top:1.6mm;width:1.1mm;height:1.1mm;border-radius:50%;background:#7b828e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.nowrap{white-space:nowrap}
+dl{display:grid;grid-template-columns:23mm 1fr;row-gap:.5mm}
+dt{font-weight:650;color:#000}
+/* For CVs with less text, so they still fill the page. */
+.roomy{font-size:9.4pt;line-height:1.43}
+.roomy section{margin-bottom:2.1mm}
+.roomy h2{margin-top:3.7mm}
+.roomy dl{grid-template-columns:24.5mm 1fr}
+.roomy li::before{top:1.85mm}
+@media screen{body{padding:12mm 0}}

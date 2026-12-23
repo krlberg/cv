@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kirill Rybkov CV</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body class="roomy">
+<header>
+  <h1>Kirill Rybkov</h1>
+  <p class="contact">Enschede, Netherlands <i>|</i> <a href="https://krlberg.dev">krlberg.dev</a> <i>|</i> <a href="https://github.com/Krlberg">github.com/Krlberg</a> <i>|</i> <a href="https://www.linkedin.com/in/kirillrybkov/">linkedin.com/in/kirillrybkov</a></p>
+  <p>Second-year Advanced Technology student interested in robotics, machine learning and learning-based control.</p>
+</header>
+
+<h2>Education</h2>
+<section>
+  <div class="row"><h3>University of Twente <span>BSc Advanced Technology</span></h3><time>Sep 2025 – Sep 2028</time></div>
+  <p>GPA 7.42/10 (preliminary). Elective module: Systems and Control. Courses include Calculus 1 and 2, Linear Algebra, System Dynamics, Mechanics, Basic Electronics and Instrumentation, and Error Analysis &amp; Programming.</p>
+</section>
+<section>
+  <div class="row"><h3>The British School of Barcelona <span>A-Levels</span></h3><time>Sep 2021 – Jun 2025</time></div>
+  <p>Mathematics A, Physics A, Computer Science A, Russian A*, Extended Project A*.</p>
+</section>
+
+<h2>Research and lab projects</h2>
+<section>
+  <div class="row"><h3>Automated tuning of a ball-on-seesaw controller <span>University team. ESP32, PID control</span></h3></div>
+  <ul>
+    <li>Cascade PID control on an ESP32-S3 moves a ping-pong ball 20 cm along a seesaw and settles it within 5 s.</li>
+    <li>The controller designed on paper met the spec in 3 of 10 runs. We built a test harness where an LLM agent, as a black-box optimiser, tuned the parameters from each new result.</li>
+    <li>After about 650 runs it met the spec in all 10, with settling time down about 50% and overshoot down about 40%.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3>ECG signal analysis <span>University team of 2. Python, signal processing</span></h3></div>
+  <ul>
+    <li>Removed drift and noise from a recording with linear-phase filters, which keep the pulse timing intact.</li>
+    <li>Used autocorrelation to analyse the heartbeat and cross-correlation to measure the pulse delay.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://github.com/Krlberg/bondsim">Bondsim</a> <span>Modelling and simulation app for dynamic systems. Python, SciPy, SymPy</span></h3></div>
+  <ul>
+    <li>Models systems as bond graphs or block diagrams, with eight numerical solvers, fitting to measured data, linearisation, symbolic transfer functions and control design (pole placement, LQR).</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://github.com/Krlberg/xrd-lab">X-ray diffraction analysis</a> <span>University lab. Python</span></h3></div>
+  <ul>
+    <li>Built a Python workflow that finds the peaks, applies Bragg's law to estimate the unit cell size, and compares the pattern with simulated crystals.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3>Piezoelectric accelerometer <span>University team. Analogue electronics, Arduino</span></h3></div>
+  <ul>
+    <li>I worked on the amplifier, filtering and software. We calibrated it on a shaker against a reference sensor.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://github.com/Krlberg/active-suspension">Active suspension for an RC car</a> <span>A-Level Extended Project, graded A*. C++, Arduino</span></h3></div>
+  <ul>
+    <li>PID control of four servos keeps an off-road car from rolling over. The essay covers the literature, design, testing and results.</li>
+  </ul>
+</section>
+
+<h2>Experience</h2>
+<section>
+  <div class="row"><h3><a href="https://www.riseteam.nl/">RISE</a> <span>Chief of Software, student rocketry team. C++</span></h3><time>Sep 2026 – Present</time></div>
+  <ul>
+    <li>Lead the software for our European Rocketry Challenge rocket. Wrote its flight state machine in C++ on NASA's F&nbsp;Prime, with a backup trigger for every stage.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://riskonradar.com/">Risk on Radar</a> <span>Co-founder &amp; CTO, engineering reliability data. Python, LLMs</span></h3><time>Apr 2026 – Present</time></div>
+  <ul>
+    <li>Built the LLM pipeline that pulls failures from research papers and checks every quote against its source by code.</li>
+    <li>Built the evaluation harness that scores it on 30 papers against an adjudicated, quote-verified reference table.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://www.radixdlt.com/blog/meet-the-project-lattic3">Lattic3</a> <span>Co-founder, strategy design. Leveraged lending startup</span></h3><time>Oct 2024 – Aug 2025</time></div>
+  <ul>
+    <li>Designed the strategy behind a one-click leveraged lending product, launched with $20k in grants.</li>
+  </ul>
+</section>
+
+<h2>Skills and awards</h2>
+<dl>
+  <dt>Programming</dt><dd>Python (NumPy, SciPy, SymPy), C++, MATLAB, Simulink, TypeScript, Git</dd>
+  <dt>Hardware</dt><dd>Arduino, ESP32, Raspberry Pi, KiCad, Onshape, SolidWorks</dd>
+  <dt>Selected for</dt><dd>Y Combinator Startup School 2026, San Francisco, from 30,000+ applicants</dd>
+  <dt>Hackathons</dt><dd>15+ entered. Finalist at ETHLisbon 2022 ($10k), 2nd at EBC10 ($5k), 3rd at LUKSO BuildUP #2 (€5k)</dd>
+  <dt>Languages</dt><dd>Russian (native), English (C2), Spanish (A2–B1)</dd>
+</dl>
+</body>
+</html>

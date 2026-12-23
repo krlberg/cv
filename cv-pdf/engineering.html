@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kirill Rybkov CV</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body class="roomy">
+<header>
+  <h1>Kirill Rybkov</h1>
+  <p class="contact">Enschede, Netherlands <i>|</i> <a href="https://krlberg.dev">krlberg.dev</a> <i>|</i> <a href="https://github.com/Krlberg">github.com/Krlberg</a> <i>|</i> <a href="https://www.linkedin.com/in/kirillrybkov/">linkedin.com/in/kirillrybkov</a></p>
+  <p>Second-year Advanced Technology student. I build control systems, embedded electronics and flight software.</p>
+</header>
+
+<h2>Education</h2>
+<section>
+  <div class="row"><h3>University of Twente <span>BSc Advanced Technology</span></h3><time>Sep 2025 – Sep 2028</time></div>
+  <p>GPA 7.42/10 (preliminary). Elective module: Systems and Control. Courses include System Dynamics, Mechanics, Basic Electronics and Instrumentation, Calculus 1 and 2, Linear Algebra, and Error Analysis &amp; Programming.</p>
+</section>
+<section>
+  <div class="row"><h3>The British School of Barcelona <span>A-Levels</span></h3><time>Sep 2021 – Jun 2025</time></div>
+  <p>Mathematics A, Physics A, Computer Science A, Russian A*, Extended Project A*.</p>
+</section>
+
+<h2>Experience</h2>
+<section>
+  <div class="row"><h3><a href="https://www.riseteam.nl/">RISE</a> <span>Chief of Software, student rocketry team. C++, F&nbsp;Prime</span></h3><time>Sep 2026 – Present</time></div>
+  <ul>
+    <li>Lead the software for ENOS, our rocket for the European Rocketry Challenge.</li>
+    <li>Wrote its flight state machine in C++ on NASA's F&nbsp;Prime. It takes the rocket from safe and armed through launch, burnout and apogee to both parachutes and landing, with a backup trigger for every stage.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://riskonradar.com/">Risk on Radar</a> <span>Co-founder &amp; CTO. Python, LLMs</span></h3><time>Apr 2026 – Present</time></div>
+  <ul>
+    <li>Building a database of why engineered parts fail, for FMEA and root-cause analysis. Designed the architecture.</li>
+    <li>Built the LLM pipeline that pulls failures from research papers and checks every quote against its source by code.</li>
+  </ul>
+</section>
+
+<h2>Engineering projects</h2>
+<section>
+  <div class="row"><h3>Ball-on-seesaw controller <span>University team. ESP32, PID control</span></h3></div>
+  <ul>
+    <li>Cascade PID control on an ESP32-S3 moves a ping-pong ball 20 cm along a seesaw and settles it within 5 s.</li>
+    <li>The paper design met the spec in 3 of 10 runs, so we built a test harness where an LLM agent tuned it from each result. After about 650 runs it met the spec in all 10, about 50% faster and with about 40% less overshoot.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://github.com/Krlberg/active-suspension">Active suspension for an RC car</a> <span>A-Level Extended Project, graded A*. C++, Arduino</span></h3></div>
+  <ul>
+    <li>Keeps a 1/10 scale off-road car from rolling over. An IMU measures the tilt, and PID loops for roll and pitch drive four servos, one per wheel.</li>
+    <li>Designed and 3D printed the linkages and mounts, then tuned it on rough terrain.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://github.com/Krlberg/bondsim">Bondsim</a> <span>Modelling and simulation app for dynamic systems. Python, SciPy, SymPy</span></h3></div>
+  <ul>
+    <li>Models systems as bond graphs or block diagrams, with eight numerical solvers and fitting to measured data.</li>
+    <li>Includes control design (Bode, root locus, pole placement, LQR) and exports the model as C code.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3>Airbrake controller for a simulated rocket <span>RISE case study. C++, F&nbsp;Prime</span></h3></div>
+  <ul>
+    <li>A PI controller built on F&nbsp;Prime that sends airbrake commands to a rocket simulator.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3>Piezoelectric accelerometer <span>University team. Analogue electronics, Arduino</span></h3></div>
+  <ul>
+    <li>I worked on the electronics and software: a charge amplifier and filter that turn the sensor's tiny charge into a <span class="nowrap">0–5 V</span> signal. We calibrated it on a shaker against a reference accelerometer.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://github.com/Krlberg/hormesis-keyboard">Wireless split keyboard</a> <span>Personal project. PCB design, KiCad</span></h3></div>
+  <ul>
+    <li>A 50-key low-profile Bluetooth keyboard with its own circuit board and firmware configuration.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3>Fire detection aircraft <span>High school team. Raspberry Pi, GPS</span></h3></div>
+  <ul>
+    <li>Built and wired a fixed-wing drone for spotting wildfires: flight controller, power, GPS, receiver and Raspberry Pi.</li>
+  </ul>
+</section>
+
+<h2>Skills and awards</h2>
+<dl>
+  <dt>Programming</dt><dd>C++, Python (NumPy, SciPy, SymPy), MATLAB, Simulink, TypeScript, Git</dd>
+  <dt>Hardware</dt><dd>Arduino, ESP32, Raspberry Pi, IMU sensing, PID control, KiCad</dd>
+  <dt>CAD</dt><dd>Onshape, SolidWorks, 3D printing</dd>
+  <dt>Hackathons</dt><dd>15+ entered. Finalist at ETHLisbon 2022 ($10k), 2nd at EBC10 ($5k), 3rd at LUKSO BuildUP #2 (€5k)</dd>
+  <dt>Selected for</dt><dd>Y Combinator Startup School 2026, San Francisco, from 30,000+ applicants</dd>
+  <dt>Languages</dt><dd>Russian (native), English (C2), Spanish (A2–B1)</dd>
+</dl>
+</body>
+</html>

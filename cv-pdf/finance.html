@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kirill Rybkov CV</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+<header>
+  <h1>Kirill Rybkov</h1>
+  <p class="contact">Enschede, Netherlands <i>|</i> <a href="https://krlberg.dev">krlberg.dev</a> <i>|</i> <a href="https://github.com/Krlberg">github.com/Krlberg</a> <i>|</i> <a href="https://www.linkedin.com/in/kirillrybkov/">linkedin.com/in/kirillrybkov</a></p>
+  <p>Second-year engineering student. I design and build leveraged trading, lending and options systems.</p>
+</header>
+
+<h2>Education</h2>
+<section>
+  <div class="row"><h3>University of Twente <span>BSc Advanced Technology</span></h3><time>Sep 2025 – Sep 2028</time></div>
+  <p>GPA 7.42/10 (preliminary). Error Analysis &amp; Programming 8.5, Calculus 2 8.0. Also Calculus 1 and Linear Algebra.</p>
+</section>
+<section>
+  <div class="row"><h3>The British School of Barcelona <span>A-Levels</span></h3><time>Sep 2021 – Jun 2025</time></div>
+  <p>Mathematics A, Physics A, Computer Science A, Russian A*, Extended Project A*.</p>
+</section>
+
+<h2>Trading strategy</h2>
+<section>
+  <div class="row"><h3><a href="https://www.radixdlt.com/blog/meet-the-project-lattic3">Lattic3</a> <span>Co-founder, strategy design. Leveraged lending startup</span></h3><time>Oct 2024 – Aug 2025</time></div>
+  <ul>
+    <li>Designed the looping strategy that multiplies lending yield. A flash loan replaces the repeated deposit-and-borrow loop, so a leveraged position opens in one transaction.</li>
+    <li>Worked out the net yield, <span class="nowrap">leverage × supply rate − (leverage − 1) × borrow rate</span>, plus the leverage cap, the rebalancing and the alerts ahead of liquidation. Launched across 18 asset pairs with $20k in grants.</li>
+    <li>Simulated a delta-neutral carry trade in Python: lend an asset, short it with 3x perpetual futures, and earn the lending yield plus funding.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3>Global currency index <span>Personal project. Python, statistics</span></h3></div>
+  <ul>
+    <li>An index of every currency from geometric means of exchange rates, so large rates like COP/USD don't dominate.</li>
+  </ul>
+</section>
+
+<h2>Finance hackathons <span>15+ hackathons entered</span></h2>
+<section>
+  <div class="row"><h3><a href="https://github.com/Krlberg/strikeline">Strikeline</a> <span>Options on ETH. Solo, Solidity and TypeScript, 147 tests</span></h3><time>ETHGlobal ETHOnline 2026</time></div>
+  <ul>
+    <li>Covered calls priced by a formula (the RMM-01 curve), so time decay widens the spread with no manual updates.</li>
+    <li>Replayed 7 days of real ETH/USD prices against an arbitrageur: in this simulation it finished $201 ahead of holding, on about $50k. Priced at 15% volatility when the market realised 46.6%, it loses to an ordinary liquidity pool.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://devpost.com/software/paragon-h8isc4">Paragon</a> <span>Leveraged stock trading without liquidations. Team, Solidity</span></h3><time>xStocks EthCC 2026, <b>$3.3k prize</b></time></div>
+  <ul>
+    <li>Splits tokenised SPY and QQQ into a stablecoin and a leveraged token, so leverage floats between 2x and 5x. We set the collateral threshold from value at risk on 30+ years of prices. I wrote the mint and redeem accounting.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://taikai.network/ethlisbon/hackathons/ethlisbon-2022/projects/cl9tpj350446301zcoiepyje5/idea">Lekker Finance</a> <span>One-click leveraged trading. Team of 4</span></h3><time>ETHLisbon 2022, <b>finalist, $10k</b></time></div>
+  <ul>
+    <li>Flash swaps open a leveraged position in one transaction. Each position is a token, so other strategies can hold it.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://github.com/Lattic3-RDX/lending-dapp">Radish</a> <span>Lending against several assets at once. Team of 2</span></h3><time>EBC10 Radix, <b>2nd place, $5k</b></time></div>
+  <ul>
+    <li>Blocks any loan or withdrawal that would leave the collateral worth less than the debt. It became Lattic3.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3>LUKSO Lending Protocol <span>Lending against crypto collateral. Solo</span></h3><time>LUKSO BuildUP #2, <b>3rd place, €5k</b></time></div>
+  <ul>
+    <li>An early lending app on the LUKSO blockchain: lock up its coin and borrow a dollar-priced one against it.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://ethglobal.com/showcase/scrbl-6d9uh">Scrbl</a> <span>Loans priced by credit score. Team of 3, Solidity</span></h3><time>ETHGlobal Brussels, <b>Worldcoin pool prize</b></time></div>
+  <ul>
+    <li>I built the pricing, health and scoring logic. A credit score sets the collateral (10–80%) and interest (10–50%).</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://ethglobal.com/showcase/the-loan-stream-vp2cc">The Loan Stream</a> <span>Loans paid out by the second. Team of 4</span></h3><time>ETHGlobal Road to Web3, <b>4 prizes, $2.8k</b></time></div>
+  <ul>
+    <li>Borrow against crypto without selling it, paid out as a continuous stream. Won Superfluid's Best Overall Project.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://ethglobal.com/showcase/oshio-99nv7">Oshio</a> <span>Margin trading on an order book. Solo, TypeScript</span></h3><time>ETHGlobal HackMoney 2026, <b>$1k prize</b></time></div>
+  <ul>
+    <li>Long and short positions on the Sui blockchain, with live risk ratio, liquidation price and borrowing cost.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://aletheia-gilt.vercel.app">Aletheia</a> <span>Prediction markets. Solo</span></h3><time>Chainlink Convergence, <b>$500 prize</b></time></div>
+  <ul>
+    <li>Winners split the losing pool in proportion to their stake. Several AI models must agree before a market is settled.</li>
+  </ul>
+</section>
+
+<h2>Software</h2>
+<section>
+  <div class="row"><h3><a href="https://www.riseteam.nl/">RISE</a> <span>Chief of Software, student rocketry team. C++</span></h3><time>Sep 2026 – Present</time></div>
+  <ul>
+    <li>Wrote our competition rocket's flight state machine in C++ on NASA's F&nbsp;Prime, with a backup trigger for every stage.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><h3><a href="https://riskonradar.com/">Risk on Radar</a> <span>Co-founder &amp; CTO, engineering reliability data. Python</span></h3><time>Apr 2026 – Present</time></div>
+  <ul>
+    <li>Built the LLM pipeline that pulls failure data from research papers and checks every quote against its source by code.</li>
+  </ul>
+</section>
+
+<h2>Skills and awards</h2>
+<dl>
+  <dt>Programming</dt><dd>Python (NumPy, SciPy, SymPy), C++, TypeScript, Solidity, MATLAB, Git</dd>
+  <dt>Selected for</dt><dd>Y Combinator Startup School 2026, San Francisco, from 30,000+ applicants</dd>
+  <dt>Languages</dt><dd>Russian (native), English (C2), Spanish (A2–B1)</dd>
+</dl>
+</body>
+</html>

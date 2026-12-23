@@ -168,12 +168,12 @@ export const RESUME_DATA = {
       link: "https://lattic3.xyz",
       articleLink: "https://www.radixdlt.com/blog/meet-the-project-lattic3",
       articleLabel: "Radix feature",
-      badges: ["Blockchain", "DeFi", "UI/UX"],
-      title: "Co-founder",
+      badges: ["Blockchain", "DeFi", "Leverage", "Flash loans"],
+      title: "Co-founder, strategy design",
       start: "Oct 2024",
       end: "Aug 2025",
       description:
-        "Started as Radish, our 2nd place project at EBC10, and grew into a decentralised finance app on the Radix blockchain that turns leveraged lending into one click. I led the frontend and marketing while my co-founder wrote the smart contracts (programs that run on the blockchain). We received $20k in Radix grants and launched the Yield Multiplier, which multiplies lending returns.",
+        "Started as Radish, our 2nd place project at EBC10, and grew into a decentralised finance app on the Radix blockchain that turns leveraged lending into one click. I designed the strategy behind its Yield Multiplier: a looping position that multiplies lending returns, opened in a single transaction with a flash loan. My co-founder wrote the smart contracts (programs that run on the blockchain). We received $20k in Radix grants and launched it across 18 asset pairs.",
     },
   ],
 
