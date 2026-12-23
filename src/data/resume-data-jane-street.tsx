@@ -216,7 +216,7 @@ export const JANE_STREET_RESUME_DATA = {
     },
     {
       hackathon: "ETHLisbon 2022",
-      hackathonUrl: "https://ethlisbon.org/",
+      hackathonUrl: "https://taikai.network/ethlisbon/hackathons/ethlisbon-2022",
       projectName: "Lekker Finance",
       projectUrl:
         "https://taikai.network/ethlisbon/hackathons/ethlisbon-2022/projects/cl9tpj350446301zcoiepyje5/idea",

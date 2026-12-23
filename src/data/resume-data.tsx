@@ -199,7 +199,7 @@ export const RESUME_DATA = {
     },
     {
       company: "Active suspension system",
-      link: "https://drive.google.com/drive/folders/1hprdeT0JMgE3-AiZxd2pWb7bdW5ykoQd",
+      link: "https://github.com/Krlberg/active-suspension",
       badges: ["Arduino", "IMU", "PID", "CAD", "3D printing"],
       title: "A-Level Extended Project, graded A*",
       start: "",
@@ -560,7 +560,7 @@ export const RESUME_DATA = {
   hackathons: [
     {
       hackathon: "ETHLisbon 2022",
-      hackathonUrl: "https://ethlisbon.org/",
+      hackathonUrl: "https://taikai.network/ethlisbon/hackathons/ethlisbon-2022",
       projectName: "Lekker Finance",
       projectUrl:
         "https://taikai.network/ethlisbon/hackathons/ethlisbon-2022/projects/cl9tpj350446301zcoiepyje5/idea",
@@ -610,7 +610,7 @@ export const RESUME_DATA = {
     },
     {
       hackathon: "ETHOxford 2025",
-      hackathonUrl: "https://ethoxford.io",
+      hackathonUrl: "https://dorahacks.io/hackathon/eth-oxford-2025",
       projectName: "Protein Mango",
       projectUrl: "https://dorahacks.io/buidl/22626",
       achievement: "Flare bounties | $3k",

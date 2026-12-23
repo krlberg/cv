@@ -19,6 +19,8 @@ time b{font-weight:650;color:#000}
 ul{list-style:none}
 li{position:relative;padding-left:4mm}
 li::before{content:"";position:absolute;left:.6mm;top:1.6mm;width:1.1mm;height:1.1mm;border-radius:50%;background:#7b828e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+p b{font-weight:650;color:#000}
+p b~a,li a{text-decoration:underline;text-decoration-color:#a5abb5;text-underline-offset:.6mm}
 .nowrap{white-space:nowrap}
 dl{display:grid;grid-template-columns:23mm 1fr;row-gap:.5mm}
 dt{font-weight:650;color:#000}
@@ -28,4 +30,8 @@ dt{font-weight:650;color:#000}
 .roomy h2{margin-top:3.7mm}
 .roomy dl{grid-template-columns:24.5mm 1fr}
 .roomy li::before{top:1.85mm}
+/* For the finance CV, which has the most text. */
+.tight{font-size:8.8pt;line-height:1.33}
+.tight section{margin-bottom:1.25mm}
+.tight h2{margin-top:2.5mm;margin-bottom:1.1mm}
 @media screen{body{padding:12mm 0}}

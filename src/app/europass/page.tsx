@@ -150,7 +150,7 @@ const PROJECTS = [
   {
     title: "Active suspension system",
     context: "A-Level Extended Project",
-    url: "https://drive.google.com/drive/folders/1hprdeT0JMgE3-AiZxd2pWb7bdW5ykoQd",
+    url: "https://github.com/Krlberg/active-suspension",
     text: "Active suspension for a 1/10 RC car: an MPU6050 IMU and a PID controller in C++ on an Arduino Nano drive servos that keep all four wheels on uneven ground. Designed and 3D printed the linkages.",
   },
   {
