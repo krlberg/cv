@@ -31,7 +31,7 @@ dt{font-weight:650;color:#000}
 .roomy dl{grid-template-columns:24.5mm 1fr}
 .roomy li::before{top:1.85mm}
 /* Larger text, used by all three CVs. */
-.large{font-size:9.5pt;line-height:1.31}
+.large{font-size:9.5pt;line-height:1.29}
 .large h2{margin-top:2.1mm;margin-bottom:1mm}
 .large h3{font-size:9.6pt}
 .large section{margin-bottom:1.1mm}
