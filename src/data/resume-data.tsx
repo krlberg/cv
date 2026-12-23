@@ -567,7 +567,8 @@ export const RESUME_DATA = {
       achievement: "Finalist | $10k",
       teamSize: 4,
       role: "Design",
-      description: "One-click leveraged trading.",
+      description:
+        "One-click leveraged trading. Positions that used to take several transactions open in a single one.",
       techStack: ["Euler", "Sommelier Finance", "DeFi", "Leverage"],
     },
     {
@@ -578,7 +579,8 @@ export const RESUME_DATA = {
       achievement: "2nd place | $5k",
       teamSize: 2,
       role: "Frontend",
-      description: "A lending app on the Radix blockchain that later became Lattic3.",
+      description:
+        "A lending app on the Radix blockchain where users combine several assets as collateral for a loan.",
       techStack: ["Next.js", "Radix", "Lending"],
     },
     {
@@ -590,7 +592,8 @@ export const RESUME_DATA = {
       achievement: "3rd place | 5k€",
       teamSize: 1,
       role: "Full stack",
-      description: "An early lending app on the LUKSO blockchain.",
+      description:
+        "An early lending app on the LUKSO blockchain. Users lock up its coin and borrow a dollar-priced one against it.",
       techStack: ["Solidity", "LUKSO", "Lending"],
     },
     {
@@ -602,7 +605,7 @@ export const RESUME_DATA = {
       teamSize: 3,
       role: "Full stack",
       description:
-        "Leveraged stock trading without forced liquidations, on the Ink blockchain.",
+        "Leveraged stock trading on the Ink blockchain. Leverage floats between 2x and 5x, with no forced liquidations.",
       techStack: ["Solidity", "TypeScript", "Full stack"],
     },
     {
@@ -614,7 +617,7 @@ export const RESUME_DATA = {
       teamSize: 3,
       role: "Frontend",
       description:
-        "Earthquake insurance that pays out automatically.",
+        "Earthquake insurance that checks each claim against earthquake data and pays out immediately.",
       techStack: ["Flare", "Mina"],
     },
     {
@@ -626,7 +629,7 @@ export const RESUME_DATA = {
       teamSize: 4,
       role: "Design, frontend",
       description:
-        "Loans paid out as a continuous stream instead of a lump sum.",
+        "Loans against crypto holdings, paid out as a continuous per-second stream instead of a lump sum.",
       techStack: ["Superfluid", "Chainlink", "Uniswap"],
     },
     {
@@ -640,7 +643,7 @@ export const RESUME_DATA = {
       teamSize: 2,
       role: "Solidity",
       description:
-        "A blockchain game where players build and upgrade a sea port with their trade earnings.",
+        "A blockchain game where players build and upgrade a sea port by trading, with provably random rewards.",
       techStack: ["Solidity", "Chainlink VRF"],
     },
     {
@@ -652,7 +655,7 @@ export const RESUME_DATA = {
       teamSize: 3,
       role: "Solidity",
       description:
-        "Loans backed by a verified identity, so borrowers put up less collateral.",
+        "Loans backed by a verified identity. A credit score tied to it lets borrowers put up less collateral.",
       techStack: ["Pyth", "Chainlink", "World ID"],
     },
     {
@@ -664,7 +667,7 @@ export const RESUME_DATA = {
       teamSize: 1,
       role: "Full stack",
       description:
-        "A simpler margin-trading app on the Sui blockchain.",
+        "A simpler margin-trading app on the Sui blockchain. One screen to open a position, with the risk shown before confirming.",
       techStack: ["Sui", "Pyth", "Next.js"],
     },
     {
@@ -676,7 +679,7 @@ export const RESUME_DATA = {
       teamSize: 1,
       role: "Full stack",
       description:
-        "Prediction markets created and settled by AI.",
+        "Prediction markets settled by AI. Several models must agree on each result, and only verified humans can open a market.",
       techStack: ["Tenderly", "Chainlink CRE", "World ID"],
     },
   ],

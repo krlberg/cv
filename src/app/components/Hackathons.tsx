@@ -17,6 +17,12 @@ export type HackathonProject = {
   readonly techStack: readonly string[];
 };
 
+/** "Design and frontend, team of 4." for the printed bullets. */
+function roleLine({ role, teamSize }: HackathonProject) {
+  const team = teamSize === 1 ? "solo" : `team of ${teamSize}`;
+  return `${role.replace(", ", " and ")}, ${team}.`;
+}
+
 function StackTags({ tags }: { tags: readonly string[] }) {
   return (
     <ul className="mt-2 flex list-none flex-wrap gap-1 p-0 print:mt-1 print:gap-0.5">
@@ -54,8 +60,8 @@ function HackathonItem({ project }: { project: HackathonProject }) {
               className="underline decoration-muted-foreground/40 underline-offset-2 hover:decoration-foreground"
             >
               {project.hackathon}
-            </a>{" "}
-            · {project.role}
+            </a>
+            , {project.role}
           </p>
         </div>
         <Badge className="align-middle" variant="outline">
@@ -133,7 +139,7 @@ export function Hackathons({
             >
               {project.projectName}
             </a>{" "}
-            — {project.description}{" "}
+            — {project.description} {roleLine(project)}{" "}
             <span className="whitespace-nowrap">
               (
               <a
@@ -141,8 +147,8 @@ export function Hackathons({
                 className="underline decoration-foreground/30 underline-offset-2"
               >
                 {project.hackathon}
-              </a>{" "}
-              · {project.achievement})
+              </a>
+              , {project.achievement.replace(" | ", ", ")})
             </span>
           </li>
         ))}
