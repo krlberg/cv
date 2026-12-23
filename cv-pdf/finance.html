@@ -27,8 +27,8 @@
   <div class="row"><h3><a href="https://www.radixdlt.com/blog/meet-the-project-lattic3">Lattic3</a> <span>Co-founder, strategy design. Leveraged lending startup on a blockchain</span></h3><time>Oct 2024 – Aug 2025</time></div>
   <ul>
     <li>Designed the strategy behind our main product, which multiplies the yield people earn from lending. A flash loan, borrowed and repaid in the same transaction, opens the whole position at once.</li>
-    <li>Worked out what a position really earns after borrowing costs, how much leverage is safe, and when to rebalance or warn the user before a liquidation.</li>
-    <li>Simulated a delta-neutral carry trade in Python: lend an asset, short it with perpetual futures, and earn the lending yield plus the funding payments.</li>
+    <li>Worked out what a position earns after borrowing costs, how much leverage is safe, and when to rebalance it.</li>
+    <li>Simulated a delta-neutral carry trade in Python on historical data we scraped ourselves: lend an asset, short it with perpetual futures, and earn the yield plus funding.</li>
     <li>Began as <a href="https://github.com/Lattic3-RDX/lending-dapp">Radish</a>, <b>2nd place ($5k)</b> at the <a href="https://eblockchainconvention.com/hackathon/">EBC10</a> blockchain hackathon in Barcelona. Launched on the Radix mainnet with 18 asset pairs and $20k in grants. I also built the front end; my co-founder wrote the smart contracts.</li>
   </ul>
 </section>
@@ -38,7 +38,8 @@
   <div class="row"><h3><a href="https://devpost.com/software/paragon-h8isc4">Paragon</a> <span>Leveraged stock trading without liquidations (Team size: 3)</span></h3><time><a href="https://xstocks-market-open.devpost.com/">xStocks EthCC 2026</a>, Cannes, <b>$3.3k prize</b></time></div>
   <ul>
     <li>Gives traders 2x to 5x leverage on SPY and QQQ without the risk of being liquidated. Each deposit is split into a stable $1 token and a leveraged token that takes all the gains and losses.</li>
-    <li>I wrote the Solidity code that issues and redeems both tokens. As a team, we set the collateral limits using value at risk on past SPY and QQQ prices and tested them against a 2008-style crash.</li>
+    <li>Leverage is total collateral divided by the value of the leveraged tokens, so it climbs as prices fall. Quadratic fees pull it back towards 3x, and below 115% collateral a reserve pool swaps its stable tokens for leveraged ones.</li>
+    <li>I wrote the Solidity code that issues and redeems both tokens. We set the collateral limits using value at risk on past SPY and QQQ prices, and it stayed fully backed in a simulated 2020-style 25% crash.</li>
   </ul>
 </section>
 <section>
@@ -76,7 +77,7 @@
   <ul>
     <li>Co-founded a platform that turns published research into a searchable database of why engineered parts fail.</li>
     <li>Built the LLM pipeline that extracts failure modes, causes and effects from papers using Google's LangExtract library, and verifies every quote against the source text.</li>
-    <li>Built the evaluation framework that benchmarks models and prompts against a verified reference set, measuring extraction accuracy and cost per paper.</li>
+    <li>Built the evaluation framework that benchmarks models on accuracy and cost against a verified reference set.</li>
   </ul>
 </section>
 <section>
