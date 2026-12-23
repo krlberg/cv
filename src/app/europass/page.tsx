@@ -67,14 +67,14 @@ const WORK: Entry[] = [
   },
   {
     dates: "10/2024–08/2025",
-    title: "Co-founder",
+    title: "Co-founder, strategy design",
     org: "Lattic3",
     orgUrl: "https://lattic3.xyz",
     place: "Remote",
     bullets: [
       "Co-founded a strategy layer on the Radix network that packages leveraged yield strategies into one-click actions",
-      "Led the Next.js frontend and marketing, and designed the strategy behind the Yield Multiplier, which loops lending positions with flash loans",
-      "Secured $20k in Radix grants and launched on mainnet",
+      "Designed the strategy behind the Yield Multiplier: one flash loan opens a looped lending position in a single transaction, which multiplies the returns",
+      "Secured $20k in Radix grants and launched on mainnet across 18 asset pairs",
     ],
     sector: "Decentralised finance (DeFi)",
   },
