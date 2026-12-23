@@ -55,12 +55,14 @@ interface WorkPeriodProps {
 function WorkPeriod({ start, end }: WorkPeriodProps) {
   if (!start && !end) return null;
 
+  const period = start === end ? start : `${start} - ${end ?? "Present"}`;
+
   return (
     <div
       className="resume-details font-mono tabular-nums text-foreground/50"
-      aria-label={`Employment period: ${start} to ${end ?? "Present"}`}
+      aria-label={`Period: ${period}`}
     >
-      {start} - {end ?? "Present"}
+      {period}
     </div>
   );
 }

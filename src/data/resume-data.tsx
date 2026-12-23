@@ -11,12 +11,12 @@ export const RESUME_DATA = {
   initials: "KR",
   locations: [
     {
-      label: "🇳🇱 Netherlands",
-      url: "https ://www.google.com/maps/place/Enschede",
+      label: "🇳🇱 Enschede, Netherlands",
+      url: "https://www.google.com/maps/place/Enschede",
     },
   ],
   about:
-    "Second-year Bachelor Advanced Technology student at the University of Twente. Wrote my first code on an Arduino at 10 and won my first crypto hackathon at 14. Now Chief of Software at RISE and co-founder of Risk on Radar.",
+    "Second-year Bachelor Advanced Technology student at the University of Twente. Wrote my first code on an Arduino at 10 and won my first blockchain hackathon at 14. Now Chief of Software at RISE and co-founder of Risk on Radar.",
   avatarUrl: "./image.png",
   contact: {
     email: "",
@@ -46,46 +46,16 @@ export const RESUME_DATA = {
 
   skillCategories: [
     {
-      id: "embedded",
-      title: "Electronics",
-      skills: [
-        { label: "Arduino/ESP32", url: "https://www.arduino.cc/" },
-        { label: "Raspberry Pi", url: "https://www.raspberrypi.com/" },
-        {
-          label: "RC electronics",
-          url: "https://en.wikipedia.org/wiki/Electronic_speed_control",
-        },
-        { label: "KiCad", url: "https://www.kicad.org/" },
-        {
-          label: "Simulink",
-          url: "https://www.mathworks.com/products/simulink.html",
-        },
-      ],
-    },
-    {
-      id: "mechanical",
-      title: "Mechanical",
-      skills: [
-        { label: "Onshape", url: "https://www.onshape.com/en/" },
-        { label: "SolidWorks", url: "https://www.solidworks.com/" },
-        {
-          label: "3D printing",
-          url: "https://en.wikipedia.org/wiki/3D_printing",
-        },
-      ],
-    },
-    {
       id: "software",
-      title: "Software",
+      title: "Programming and tools",
       skills: [
         { label: "Python", url: "https://www.python.org/" },
         { label: "C/C++", url: "https://isocpp.org/" },
-        { label: "TypeScript", url: "https://www.typescriptlang.org/docs/" },
-        { label: "Next.js", url: "https://nextjs.org/docs" },
         {
           label: "MATLAB",
           url: "https://www.mathworks.com/products/matlab.html",
         },
+        { label: "TypeScript", url: "https://www.typescriptlang.org/docs/" },
         { label: "Git", url: "https://github.com/Krlberg" },
         {
           label: "Claude Code",
@@ -94,8 +64,60 @@ export const RESUME_DATA = {
       ],
     },
     {
+      id: "robotics",
+      title: "Robotics and embedded",
+      skills: [
+        { label: "F Prime", url: "https://fprime.jpl.nasa.gov/" },
+        { label: "Arduino/ESP32", url: "https://www.arduino.cc/" },
+        { label: "Raspberry Pi", url: "https://www.raspberrypi.com/" },
+        {
+          label: "IMU sensing",
+          url: "https://en.wikipedia.org/wiki/Inertial_measurement_unit",
+        },
+        {
+          label: "PID control",
+          url: "https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller",
+        },
+        {
+          label: "Simulink",
+          url: "https://www.mathworks.com/products/simulink.html",
+        },
+        {
+          label: "RC electronics",
+          url: "https://en.wikipedia.org/wiki/Electronic_speed_control",
+        },
+      ],
+    },
+    {
+      id: "ml",
+      title: "Machine learning",
+      skills: [
+        {
+          label: "LLM extraction pipelines (LangExtract)",
+          url: "https://github.com/google/langextract",
+        },
+        {
+          label: "NLP",
+          url: "https://en.wikipedia.org/wiki/Natural_language_processing",
+        },
+      ],
+    },
+    {
+      id: "mechanical",
+      title: "CAD and fabrication",
+      skills: [
+        { label: "Onshape", url: "https://www.onshape.com/en/" },
+        { label: "SolidWorks", url: "https://www.solidworks.com/" },
+        { label: "KiCad", url: "https://www.kicad.org/" },
+        {
+          label: "3D printing",
+          url: "https://en.wikipedia.org/wiki/3D_printing",
+        },
+      ],
+    },
+    {
       id: "blockchain",
-      title: "Blockchain",
+      title: "Blockchain (smart contracts)",
       skills: [
         { label: "Solidity", url: "https://soliditylang.org/" },
         { label: "Foundry", url: "https://www.getfoundry.sh/" },
@@ -103,6 +125,9 @@ export const RESUME_DATA = {
       ],
     },
   ],
+
+  // CEFR levels. Spanish is B1 except spoken production and writing (A2).
+  languages: ["Russian (native)", "English (C2)", "Spanish (A2-B1)"],
 
   // Reverse-chronological by start date.
   work: [
@@ -116,7 +141,7 @@ export const RESUME_DATA = {
       // Facts from enos-fsw (FlightMain, FlightConfig). The sensors are still
       // simulated, so this describes the flight logic, not a flown rocket.
       description:
-        "I wrote the flight state machine for ENOS, the RISE student team's rocket for the European Rocketry Challenge, in C++ on NASA's F Prime framework. It takes the rocket from safe and armed through launch, burnout and apogee to drogue and main parachute deployment and landing, with a backup trigger for every stage.",
+        "I lead the software for ENOS, the RISE student rocketry team's rocket for the European Rocketry Challenge (EuRoC), and wrote its flight state machine in C++ on NASA's F Prime framework. It takes the rocket from safe and armed through launch, burnout and apogee to both parachute deployments and landing, with a backup trigger for every stage.",
     },
     {
       company: "Risk on Radar",
@@ -136,34 +161,53 @@ export const RESUME_DATA = {
       start: "Apr 2026",
       end: undefined,
       description:
-        "A reliability platform that turns scattered knowledge on why engineered parts fail into a living failure database, so engineers can learn from failures in other fields during FMEA and root-cause analysis. As CTO I designed the app's architecture and built its LLM extraction pipeline on LangExtract, with every source quote checked by code, plus an evaluation harness on a hand-checked 30-paper benchmark.",
+        "A reliability platform that turns scattered knowledge on why engineered parts fail into a living failure database for FMEA and root-cause analysis. As CTO I designed the app's architecture and built the LangExtract-based LLM pipeline that pulls failures from research papers and checks every quote by code, plus an evaluation harness that scores it on 30 papers against an adjudicated, quote-verified reference table.",
     },
     {
       company: "Lattic3",
       link: "https://lattic3.xyz",
       articleLink: "https://www.radixdlt.com/blog/meet-the-project-lattic3",
       articleLabel: "Radix feature",
-      badges: ["Crypto", "DeFi", "Flash loans", "UI/UX"],
+      badges: ["Blockchain", "DeFi", "UI/UX"],
       title: "Co-founder",
       start: "Oct 2024",
       end: "Aug 2025",
       description:
-        "Started as Radish, our 2nd place project at EBC10, and grew into a strategy layer on Radix that packages leveraged yield strategies into one-click actions. I led the frontend and marketing while my co-founder wrote the Scrypto contracts. We received $20k in Radix grants and launched on mainnet with the Yield Multiplier, which loops lending positions using flash loans.",
+        "Started as Radish, our 2nd place project at EBC10, and grew into a decentralised finance app on the Radix blockchain that turns leveraged lending into one click. I led the frontend and marketing while my co-founder wrote the smart contracts (programs that run on the blockchain). We received $20k in Radix grants and launched the Yield Multiplier, which multiplies lending returns.",
     },
   ],
 
   engineeringProjects: [
     {
+      company: "Ball-on-seesaw cascade control",
+      link: undefined,
+      badges: ["ESP32", "PID", "Control", "LLM agent"],
+      title: "University team project",
+      start: "",
+      end: "",
+      description: (
+        <p>
+          Cascade PID control on an ESP32-S3 that moves a ping-pong ball 20 cm
+          along a seesaw and settles it within 5 s. The controller designed on
+          paper met the spec in only 3 of 10 rig runs, and hand-tuning proved
+          inefficient, so we built a test harness where an LLM agent, as a
+          black-box optimiser, tuned the parameters from each new rig result.
+          After about 650 runs, 10 of 10 met the spec, with mean settling time
+          down about 50% and overshoot about 40%.
+        </p>
+      ),
+    },
+    {
       company: "Active suspension system",
       link: "https://drive.google.com/drive/folders/1hprdeT0JMgE3-AiZxd2pWb7bdW5ykoQd",
       badges: ["Arduino", "IMU", "PID", "CAD", "3D printing"],
-      title: "Completed during EPQ A-Level",
+      title: "A-Level Extended Project, graded A*",
       start: "",
       end: "",
       description: (
         <p>
           Active suspension system for a 1/10 off-road RC car that keeps it
-          from rolling over or losing grip on uneven ground. An Arduino Nano
+          from rolling over or losing traction on uneven ground. An Arduino Nano
           reads the tilt from an MPU6050 IMU, and a PID controller I wrote in
           C++ drives servos that shift the car&apos;s centre of mass. I designed
           and 3D printed the linkages and mounts, then tuned it on rough terrain.
@@ -195,8 +239,7 @@ export const RESUME_DATA = {
       end: "",
       description: (
         <p>
-          University project: an accelerometer for measuring subwoofer
-          vibrations, built from a piezo ring and a brass mass inside a 3D
+          An accelerometer for measuring subwoofer vibrations, built from a piezo ring and a brass mass inside a 3D
           printed housing. I worked on the electronics and software. The piezo
           only gives off a tiny charge, so I used a charge amplifier to turn it
           into a voltage, biased to 2.5 V so it fits the Arduino&apos;s 0 to 5 V
@@ -207,26 +250,41 @@ export const RESUME_DATA = {
     },
   ],
 
+  events: [
+    {
+      company: "Y Combinator Startup School",
+      link: "https://events.ycombinator.com/startup-school-2026",
+      badges: [],
+      title: "San Francisco, United States",
+      start: "Jul 2026",
+      end: "Jul 2026",
+      description:
+        "Selected from 30,000+ applicants for Y Combinator's two-day founder event: founder talks and networking.",
+    },
+  ],
+
   education: {
     university: {
       school: "University of Twente",
       schoolUrl: "https://www.utwente.nl/en/",
-      degree: "Bachelor Advanced Technology",
+      degree: "Bachelor of Science in Advanced Technology",
       degreeUrl:
         "https://www.utwente.nl/en/education/bachelor/programmes/advanced-technology/",
       start: "Sep 2025",
       end: "Sep 2028",
-      gpa: "7.5 / 10",
+      gpa: "7.42 / 10 (preliminary)",
+      summary: "Elective module: Systems and Control (SysCo)",
       courseGroups: [],
     },
     secondary: {
       school: "The British School of Barcelona",
       schoolUrl: "https://www.britishschoolbarcelona.com/",
-      degree: "A-Levels & IGCSE",
+      degree: "A-Levels and IGCSE",
       degreeUrl: "",
       start: "Sep 2021",
       end: "Jun 2025",
-      summary: "A*A*AAA",
+      summary:
+        "A-Levels: Russian A*, Extended Project Qualification A*, Mathematics A, Physics A, Computer Science A",
       courseGroups: [],
     },
   },
@@ -509,7 +567,7 @@ export const RESUME_DATA = {
       achievement: "Finalist | $10k",
       teamSize: 4,
       role: "Design",
-      description: "One-click leveraged futures platform.",
+      description: "One-click leveraged trading.",
       techStack: ["Euler", "Sommelier Finance", "DeFi", "Leverage"],
     },
     {
@@ -520,11 +578,11 @@ export const RESUME_DATA = {
       achievement: "2nd place | $5k",
       teamSize: 2,
       role: "Frontend",
-      description: "Multi-collateralized lending dApp built on Radix.",
+      description: "A lending app on the Radix blockchain that later became Lattic3.",
       techStack: ["Next.js", "Radix", "Lending"],
     },
     {
-      hackathon: "BuildUP #2",
+      hackathon: "LUKSO BuildUP #2",
       hackathonUrl:
         "https://medium.com/lukso/buildup-2-hackathon-winners-0f784793bc43",
       projectName: "LUKSO Lending Protocol",
@@ -532,7 +590,7 @@ export const RESUME_DATA = {
       achievement: "3rd place | 5k€",
       teamSize: 1,
       role: "Full stack",
-      description: "Early lending protocol built on LUKSO.",
+      description: "An early lending app on the LUKSO blockchain.",
       techStack: ["Solidity", "LUKSO", "Lending"],
     },
     {
@@ -544,7 +602,7 @@ export const RESUME_DATA = {
       teamSize: 3,
       role: "Full stack",
       description:
-        "First-ever liquidation-free tokenized equity leverage platform on the Ink chain.",
+        "Leveraged stock trading without forced liquidations, on the Ink blockchain.",
       techStack: ["Solidity", "TypeScript", "Full stack"],
     },
     {
@@ -556,8 +614,34 @@ export const RESUME_DATA = {
       teamSize: 3,
       role: "Frontend",
       description:
-        "Parametric earthquake insurance with automated claims via ZKPs.",
+        "Earthquake insurance that pays out automatically.",
       techStack: ["Flare", "Mina"],
+    },
+    {
+      hackathon: "ETHGlobal Road to Web3",
+      hackathonUrl: "https://ethglobal.com/events/roadtoweb3",
+      projectName: "The Loan Stream",
+      projectUrl: "https://ethglobal.com/showcase/the-loan-stream-vp2cc",
+      achievement: "Bounties | $2.8k",
+      teamSize: 4,
+      role: "Design, frontend",
+      description:
+        "Loans paid out as a continuous stream instead of a lump sum.",
+      techStack: ["Superfluid", "Chainlink", "Uniswap"],
+    },
+    {
+      hackathon: "Chainlink Hacker House 2023",
+      hackathonUrl:
+        "https://taikai.network/chainlink/hackathons/hackerhouse-sc23",
+      projectName: "DecentPort",
+      projectUrl:
+        "https://taikai.network/chainlink/hackathons/hackerhouse-sc23/projects/cln77ho7m004bvx0108a91vv1/idea",
+      achievement: "2nd place | $2.5k",
+      teamSize: 2,
+      role: "Solidity",
+      description:
+        "A blockchain game where players build and upgrade a sea port with their trade earnings.",
+      techStack: ["Solidity", "Chainlink VRF"],
     },
     {
       hackathon: "ETHGlobal Brussels",
@@ -568,7 +652,7 @@ export const RESUME_DATA = {
       teamSize: 3,
       role: "Solidity",
       description:
-        "Under-collateralized lending platform leveraging Worldcoin identity.",
+        "Loans backed by a verified identity, so borrowers put up less collateral.",
       techStack: ["Pyth", "Chainlink", "World ID"],
     },
     {
@@ -578,9 +662,9 @@ export const RESUME_DATA = {
       projectUrl: "https://ethglobal.com/showcase/oshio-99nv7",
       achievement: "Sui bounty | $1k",
       teamSize: 1,
-      role: "Frontend",
+      role: "Full stack",
       description:
-        "Margin-trading app on Sui focused on simpler UX, using DeepBook and Pyth to make leveraged trading more accessible.",
+        "A simpler margin-trading app on the Sui blockchain.",
       techStack: ["Sui", "Pyth", "Next.js"],
     },
     {
@@ -588,11 +672,11 @@ export const RESUME_DATA = {
       hackathonUrl: "https://chain.link/hackathon",
       projectName: "Aletheia",
       projectUrl: "https://aletheia-gilt.vercel.app",
-      achievement: "World ID | $500",
+      achievement: "World ID prize | $500",
       teamSize: 1,
       role: "Full stack",
       description:
-        "Prediction markets with AI consensus resolution and market creation (+ Sybil resistance).",
+        "Prediction markets created and settled by AI.",
       techStack: ["Tenderly", "Chainlink CRE", "World ID"],
     },
   ],

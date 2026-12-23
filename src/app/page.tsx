@@ -6,6 +6,7 @@ import { Education } from "./components/Education";
 import { Skills } from "./components/Skills";
 import { Header } from "./components/Header";
 import { Hackathons } from "./components/Hackathons";
+import { Languages } from "./components/Languages";
 
 const SITE_URL = "https://krlberg.dev";
 const TITLE = "Kirill Rybkov CV";
@@ -128,6 +129,13 @@ export default function ResumePage() {
               university,
               secondary,
             ]}
+          />
+
+          <Languages languages={RESUME_DATA.languages} />
+
+          <WorkExperience
+            work={RESUME_DATA.events}
+            title="Conferences and seminars"
           />
 
           <Hackathons />

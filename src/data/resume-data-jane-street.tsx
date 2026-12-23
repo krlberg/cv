@@ -124,6 +124,7 @@ export const JANE_STREET_RESUME_DATA = {
   ],
 
   // The fire detection drone is left out: mostly wiring, little to discuss.
+  // The seesaw is left out too, to hold the two pages as sent.
   // The accelerometer is reworded tighter so the whole thing holds two pages.
   engineeringProjects: [
     {
@@ -138,7 +139,9 @@ export const JANE_STREET_RESUME_DATA = {
     },
     ...RESUME_DATA.engineeringProjects
       .filter(
-        (project) => project.company !== "Autonomous fire detection aircraft",
+        (project) =>
+          project.company !== "Autonomous fire detection aircraft" &&
+          project.company !== "Ball-on-seesaw cascade control",
       )
       .map((project) =>
         project.company === "Piezoelectric accelerometer"
