@@ -37,16 +37,16 @@
 <section>
   <div class="row"><h3><a href="https://devpost.com/software/paragon-h8isc4">Paragon</a> <span>Leveraged stock trading without liquidations (Team size: 3)</span></h3><time><a href="https://xstocks-market-open.devpost.com/">xStocks EthCC 2026</a>, Cannes, <b>$3.3k prize</b></time></div>
   <ul>
-    <li>Gives traders 2x to 5x leverage on SPY and QQQ without the risk of being liquidated. Each deposit is split into a stable $1 token and a leveraged token that takes all the gains and losses.</li>
-    <li>Leverage is total collateral divided by the value of the leveraged tokens, so it climbs as prices fall. Quadratic fees pull it back towards 3x, and below 115% collateral a reserve pool swaps its stable tokens for leveraged ones.</li>
-    <li>I wrote the Solidity code that issues and redeems both tokens. We set the collateral limits using value at risk on past SPY and QQQ prices, and it stayed fully backed in a simulated 2020-style 25% crash.</li>
+    <li>Targets 2x to 5x leverage on SPY and QQQ without force-closing anyone. Each deposit is split into a stable $1 token and a leveraged token that takes all the gains and losses, and can fall to zero.</li>
+    <li>Leverage climbs as prices fall, so quadratic fees push it back towards 3x. If collateral drops below 115% of the stable tokens, a reserve pool swaps its stable tokens for leveraged ones.</li>
+    <li>I wrote the core Solidity code that issues and redeems both tokens. We set the collateral limits using value at risk on past SPY and QQQ prices (the worst day in 1,000), and the $1 token stayed fully backed in a simulated 25% fall.</li>
   </ul>
 </section>
 <section>
   <div class="row"><h3><a href="https://github.com/Krlberg/strikeline">Strikeline</a> <span>Options trading app (Team size: 1)</span></h3><time><a href="https://ethglobal.com/events/ethonline2026">ETHOnline 2026</a>, online</time></div>
   <ul>
-    <li>Lets people earn income on ETH by selling covered calls. They choose the strike price and expiry, keep the ETH in their own wallet, and come out ahead if it moves less than the volatility they set.</li>
-    <li>I built it in Solidity and TypeScript and tested it on a week of real prices. It beat simply holding ETH when I priced volatility high enough, but lost to a standard automated market maker when I priced it too low.</li>
+    <li>Lets people earn income on ETH by selling covered calls. They choose the strike, expiry and volatility, and the ETH stays in their own wallet.</li>
+    <li>I built it in Solidity and TypeScript and simulated it on a week of real prices. It beat holding ETH at all six volatilities I tried, but lost to a standard automated market maker when I priced volatility far too low.</li>
   </ul>
 </section>
 <section>
